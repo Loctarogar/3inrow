@@ -8,45 +8,43 @@ public class CityAnchorsManager : MonoBehaviour
 {
     [SerializeField] private RectTransform mapBackground;
     [SerializeField] private RectTransform markersParent;
+    [SerializeField] private RectTransform buttonsParent;
+
 
     [ContextMenu("Normalize All City Markers")]
     public void NormalizeAllCityMarkers()
     {
-        if (mapBackground == null || markersParent == null)
+        if (mapBackground == null || markersParent == null || buttonsParent == null)
         {
-            Debug.LogError("Assign Map Background and Markers Parent.");
+            Debug.LogError("Assign Map Background, Markers Parent and Buttons Parent.");
             return;
         }
 
-        foreach (RectTransform marker in markersParent.GetComponentsInChildren<RectTransform>())
+        foreach (RectTransform parent in new[] { markersParent, buttonsParent })
         {
-            if (marker == markersParent)
-                continue;
+            foreach (RectTransform item in parent.GetComponentsInChildren<RectTransform>())
+            {
+                if (item == parent)
+                    continue;
 
-            Vector3 worldPosition = marker.position;
+                Vector3 worldPosition = item.position;
+                Vector3 localPosition = mapBackground.InverseTransformPoint(worldPosition);
 
-            Vector3 localPosition =
-                mapBackground.InverseTransformPoint(worldPosition);
+                Rect rect = mapBackground.rect;
 
-            Rect rect = mapBackground.rect;
+                float normalizedX = (localPosition.x - rect.xMin) / rect.width;
+                float normalizedY = (localPosition.y - rect.yMin) / rect.height;
 
-            float normalizedX =
-                (localPosition.x - rect.xMin) / rect.width;
-
-            float normalizedY =
-                (localPosition.y - rect.yMin) / rect.height;
-
-            marker.anchorMin = new Vector2(normalizedX, normalizedY);
-            marker.anchorMax = new Vector2(normalizedX, normalizedY);
-            marker.anchoredPosition = Vector2.zero;
+                item.anchorMin = new Vector2(normalizedX, normalizedY);
+                item.anchorMax = new Vector2(normalizedX, normalizedY);
+                item.anchoredPosition = Vector2.zero;
+            }
         }
 
 #if UNITY_EDITOR
-        EditorUtility.SetDirty(gameObject.scene.IsValid()
-            ? this
-            : gameObject);
+        EditorUtility.SetDirty(gameObject.scene.IsValid() ? this : gameObject);
 #endif
 
-        Debug.Log("City markers normalized.");
+        Debug.Log("Map elements normalized.");
     }
 }
