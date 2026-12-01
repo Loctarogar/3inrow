@@ -3121,6 +3121,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CityAnchorsManager
   mapBackground: {fileID: 678940502}
   markersParent: {fileID: 1187548531}
+  buttonsParent: {fileID: 1173876720}
 --- !u!1 &1280201292
 GameObject:
   m_ObjectHideFlags: 0
