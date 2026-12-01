@@ -9,23 +9,41 @@ public static class SaveManager
     {
         return Path.Combine(SaveFolder, $"slot_{slot}.json");
     }
-    public static void SaveGame(int slot, HeroData data)
+    public static void SaveGame()
     {
-        if (slot < 0 || slot > 7 || data == null)
+        HeroData hero = HeroData.instance;
+
+        int heroSlot = GetHeroSlot();
+
+        if (heroSlot == -1) 
         {
-            return;
+            heroSlot = GetFirstFreeSlot();
         }
+
         Directory.CreateDirectory(SaveFolder);
 
-        string json = JsonUtility.ToJson(data, true);
-        File.WriteAllText(GetSavePath(slot), json);
+        string json = JsonUtility.ToJson(hero, true);
+        File.WriteAllText(GetSavePath(heroSlot), json);
 
-        Debug.Log("Game saved in slot " + slot);
+        Debug.Log("Game saved in slot " + heroSlot);
+
+
+        //if (slot < 0 || slot > 7 || data == null)
+        //{
+        //    return;
+        //}
+        //Directory.CreateDirectory(SaveFolder);
+
+        //string json = JsonUtility.ToJson(data, true);
+        //File.WriteAllText(GetSavePath(slot), json);
+
+        //Debug.Log("Game saved in slot " + slot);
     }
 
     private static int GetHeroSlot()
     {
         string heroName = HeroData.instance.heroName;
+
         for (int i = 0; i < 8; i++)
         {
             HeroData hero = LoadGame(i);

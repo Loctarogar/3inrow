@@ -108,16 +108,20 @@ public class HeroSelectionController : MonoBehaviour
             heroCountry = currentHeroes[currentHeroIndex].heroCountry,
             completedBattles = new List<string>()
         };
+        // 
+        //int freeSlot = SaveManager.GetFirstFreeSlot();
 
-        int freeSlot = SaveManager.GetFirstFreeSlot();
+        //if (freeSlot == -1)
+        //{
+        //    heroExistsMessage.text = "Wszystkie sloty są zajęte.";
+        //    return;
+        //}
 
-        if (freeSlot == -1)
-        {
-            heroExistsMessage.text = "Wszystkie sloty są zajęte.";
-            return;
-        }
+        //SaveManager.SaveGame(freeSlot, HeroData.instance);
+        //
 
-        SaveManager.SaveGame(freeSlot, HeroData.instance);
+        SaveManager.SaveGame();
+
 
         StoryManager.ShowFinalImage = true;
         //SceneManager.LoadScene("StoryScene");
