@@ -23,6 +23,21 @@ public static class SaveManager
         Debug.Log("Game saved in slot " + slot);
     }
 
+    private static int GetHeroSlot()
+    {
+        string heroName = HeroData.instance.heroName;
+        for (int i = 0; i < 8; i++)
+        {
+            HeroData hero = LoadGame(i);
+            if (hero != null && hero.heroName == heroName)
+            {
+                return i;
+            }
+        }
+
+        return -1;
+    }
+
     public static HeroData LoadGame(int slot)
     {
         if (slot < 0 || slot > 7)
