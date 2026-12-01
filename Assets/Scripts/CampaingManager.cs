@@ -14,6 +14,11 @@ public class CampaingManager : MonoBehaviour
         InitializeCampaign();
     }
 
+    public bool IsBattleCompleted(string markerName)
+    {
+        return HeroData.instance.completedBattles.Contains(markerName);
+    }
+
     public void InitializeCampaign()
     {
         if (HeroData.instance == null)
