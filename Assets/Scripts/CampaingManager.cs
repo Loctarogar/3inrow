@@ -86,11 +86,29 @@ public class CampaingManager : MonoBehaviour
         {
             if(IsBattleCompleted(child.name))
             {
-                child.GetComponent<Image>().sprite = unavailableSprite;
+                child.GetComponent<Image>().sprite = conqueredSprite;
             }
+
+
+            // może lepiej sprawdzać jaki jest campaignStage i 
+            // sprawdzać miasta według campaignStage?
+            // jeżeli campaignStage = 1 to tylko stolica dostępna
+            // a wszystkie inne miasta niedostępne.
+            // gdyż campaignStage = 4 to trzeba dla miast z campaignStage 1,2 oraz 3
+            // ustawić conqueredSprite. dla campaignStage 4 sprawdzić requiresOrder, jeżeli true
+            // to pobrać listę miast i dla każdego miasta sprawdzać walki czy są wygrane. każdą wygraną walkę
+            // zmieniać sprite. jeżeli dla któregoś miasta nie wszystkie walki wygrane to dla następnuch miast 
+            // ustalić sprity na unavailableSprite. i dla następnych campaignStage też. taka
+            // wielopoziomowa pętla
+
             if (!IsBattleCompleted(child.name))
             {
-                child.GetComponent<Image>().sprite = unavailableSprite;
+                // pobrać campaignStage oraz heroCountry z HeroData
+                // wybrać miasta dla campaignStage oraz requiresOrder
+                // if requiresOrder to dla każdego miasta z listy sprawdzać czy wszystkie walki wygrane
+                // dla wygranych zmieniać sprite na conqueredSprite
+                // jeżeli dla pierwszego miasta nie wszystkie walki wygrane to dla następnych miast ustalić
+                // sprity na unavailableSprite
             }
 
 
