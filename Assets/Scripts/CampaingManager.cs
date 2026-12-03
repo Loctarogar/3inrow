@@ -2,6 +2,12 @@ using UnityEngine;
 
 public class CampaingManager : MonoBehaviour
 {
+    [Header("City Markers")]
+    [SerializeField] private Transform cityMarkersParent;
+    [SerializeField] private Sprite availableSprite;
+    [SerializeField] private Sprite conqueredSprite;
+    [SerializeField] private Sprite unavailableSprite;
+
     [Header("Campaign References")]
     [SerializeField] private MechanisCampaign mechanisCampaign;
     [SerializeField] private EldoriaCampaign eldoriaCampaign;

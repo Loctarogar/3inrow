@@ -5275,6 +5275,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9f17b1ab48c092249a65b0ebc5c00377, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CampaingManager
+  cityMarkersParent: {fileID: 1187548531}
+  availableSprite: {fileID: 7468554711264654044, guid: 997247b7e9bc0314fbf6797dc7e22715, type: 3}
+  conqueredSprite: {fileID: 21300000, guid: 8b87e387661dba84aac293ab9482e96a, type: 3}
+  unavailableSprite: {fileID: 21300000, guid: d96bc6287d0e8aa47a799192f3843701, type: 3}
   mechanisCampaign: {fileID: 938454723}
   eldoriaCampaign: {fileID: 938454722}
 --- !u!4 &938454725
