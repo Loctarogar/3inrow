@@ -1,4 +1,6 @@
+using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class CampaingManager : MonoBehaviour
 {
@@ -18,6 +20,7 @@ public class CampaingManager : MonoBehaviour
     private void Start()
     {
         InitializeCampaign();
+        UpdateCityMarkers();
     }
 
     public bool IsBattleCompleted(string markerName)
@@ -61,6 +64,83 @@ public class CampaingManager : MonoBehaviour
         }
 
         Debug.Log("Campaign initialized: " + HeroData.instance.heroCountry + "Stages: " + ActiveStages.Length);
+    }
+
+    public void UpdateCityMarkers()
+    {
+        if (HeroData.instance == null || ActiveStages == null ||
+            cityMarkersParent == null)
+        {
+            Debug.LogError("Missing campaign or marker references.");
+            return;
+        }
+
+        bool previousStagesCompleted = true;
+
+        foreach (CampaignStage stage in ActiveStages)
+        {
+            bool previousCitiesCompleted = true;
+            bool stageCompleted = true;
+
+            foreach (string city in stage.cities)
+            {
+                List<Image> cityMarkers = new List<Image>();
+
+                foreach (Transform marker in cityMarkersParent)
+                {
+                    if (marker.name.Contains(city))
+                    {
+                        Image image = marker.GetComponent<Image>();
+
+                        if (image != null)
+                            cityMarkers.Add(image);
+                    }
+                }
+
+                cityMarkers.Sort((a, b) =>
+                    string.CompareOrdinal(a.name, b.name));
+
+                bool cityCompleted = cityMarkers.Count > 0;
+                bool nextBattleAvailable = true;
+
+                foreach (Image marker in cityMarkers)
+                {
+                    bool completed = IsBattleCompleted(marker.name);
+
+                    if (completed)
+                    {
+                        marker.sprite = conqueredSprite;
+                    }
+                    else
+                    {
+                        cityCompleted = false;
+
+                        bool cityAvailable =
+                            previousStagesCompleted &&
+                            (!stage.requiresOrder || previousCitiesCompleted);
+
+                        if (cityAvailable && nextBattleAvailable)
+                        {
+                            marker.sprite = availableSprite;
+                            nextBattleAvailable = false;
+                        }
+                        else
+                        {
+                            marker.sprite = unavailableSprite;
+                        }
+                    }
+                }
+
+                if (!cityCompleted)
+                    stageCompleted = false;
+
+                if (!cityCompleted)
+                    previousCitiesCompleted = false;
+            }
+
+            if (!stageCompleted)
+                previousStagesCompleted = false;
+        }
     }
 
     // Update is called once per frame
