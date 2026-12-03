@@ -13,6 +13,7 @@ public class HeroData
     public int heroMagic;
     public int heroProtection;
     public string heroCountry;
+    public int campaignStage = 0;
 
     public List<string> completedBattles = new List<string>();
 

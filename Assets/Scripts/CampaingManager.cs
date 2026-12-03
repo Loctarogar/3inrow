@@ -88,7 +88,7 @@ public class CampaingManager : MonoBehaviour
 
                 foreach (Transform marker in cityMarkersParent)
                 {
-                    if (marker.name.Contains(city))
+                    if (marker.name.Contains(HeroData.instance.heroCountry + city))
                     {
                         Image image = marker.GetComponent<Image>();
 
