@@ -82,43 +82,20 @@ public class CampaingManager : MonoBehaviour
 
         List<Image> cityMarkers = new List<Image>();
 
-        foreach (Transform child in cityMarkersParent)
-        {
-            if(IsBattleCompleted(child.name))
-            {
-                child.GetComponent<Image>().sprite = conqueredSprite;
-            }
-
-
-            // może lepiej sprawdzać jaki jest campaignStage i 
-            // sprawdzać miasta według campaignStage?
-            // jeżeli campaignStage = 1 to tylko stolica dostępna
-            // a wszystkie inne miasta niedostępne.
-            // gdyż campaignStage = 4 to trzeba dla miast z campaignStage 1,2 oraz 3
-            // ustawić conqueredSprite. dla campaignStage 4 sprawdzić requiresOrder, jeżeli true
-            // to pobrać listę miast i dla każdego miasta sprawdzać walki czy są wygrane. każdą wygraną walkę
-            // zmieniać sprite. jeżeli dla któregoś miasta nie wszystkie walki wygrane to dla następnuch miast 
-            // ustalić sprity na unavailableSprite. i dla następnych campaignStage też. taka
-            // wielopoziomowa pętla
-
-            if (!IsBattleCompleted(child.name))
-            {
-                // pobrać campaignStage oraz heroCountry z HeroData
-                // wybrać miasta dla campaignStage oraz requiresOrder
-                // if requiresOrder to dla każdego miasta z listy sprawdzać czy wszystkie walki wygrane
-                // dla wygranych zmieniać sprite na conqueredSprite
-                // jeżeli dla pierwszego miasta nie wszystkie walki wygrane to dla następnych miast ustalić
-                // sprity na unavailableSprite
-            }
-
-
-        }
-
-
-
-
-
-        //
+        // Zmiana etapów kampanii:
+        // każdy raz po przejściu do mapy sprawdzać jaki jest etap kampanii w HeroData
+        // z CampaignStage pobierać listę miast dla danego etapu i sprawdzać czy wszystkie miasta 
+        // wygrane. jeżeli tak to zmieniać etap kampanii na następny. 
+        // 
+        // Zmiana ikonek miast:
+        // po sprawdzeniu etapu kampanii ustawiane odpowiednie ikonki miast. ustawienie odbywa się w 3 etapy :
+        // 1. dla wszystkich poprzednich etapów gry (jeżeli są) pobierane nazwy miast i ustawiane jako conqueredSprite.
+        // 2. dla bieżącego etapu sprawdzane jest czy requiresOrder = true. jeżeli tak to dla każdego miasta sprawdzane
+        //    walki po kolei jakie są wygrane, dla takich ustawiano conqueredSprite. pierwsza walka która nie jest wygrana 
+        //    jest ustawiana jako availableSprite. wszystkie następne dla tego etapu gry ustawiane jako unavailableSprite.
+        //    jeżeli requiresOrder = false to dla każdego miasta sprawdzane
+        //    walki po kolei jakie są wygrane, dla takich ustawiano conqueredSprite. a dla reszty availableSprite
+        // 3. dla reszty etapów gry pobierane nazwy miast i ustawiane jako unavailableSprite.
     }
 
     // Update is called once per frame
