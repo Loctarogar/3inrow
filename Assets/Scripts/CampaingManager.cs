@@ -198,7 +198,7 @@ public class CampaingManager : MonoBehaviour
 
             foreach (Transform marker in cityMarkersParent)
             {
-                if (!marker.name.Contains(HeroData.instance.heroCountry + city))
+                if (!marker.name.Contains(city))
                     continue;
 
                 cityHasMarkers = true;
