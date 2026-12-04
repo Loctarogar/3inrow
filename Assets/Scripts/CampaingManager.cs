@@ -20,6 +20,7 @@ public class CampaingManager : MonoBehaviour
     private void Start()
     {
         InitializeCampaign();
+        CheckCampaignStage();
         UpdateCityMarkers();
     }
 
@@ -66,36 +67,164 @@ public class CampaingManager : MonoBehaviour
         Debug.Log("Campaign initialized: " + HeroData.instance.heroCountry + "Stages: " + ActiveStages.Length);
     }
 
+    // Zmiana etapów kampanii:
+    // każdy raz po przejściu do mapy sprawdzać jaki jest etap kampanii w HeroData
+    // z CampaignStage pobierać listę miast dla danego etapu i sprawdzać czy wszystkie miasta 
+    // wygrane. jeżeli tak to zmieniać etap kampanii na następny. 
+    // 
+    // Zmiana ikonek miast:
+    // po sprawdzeniu etapu kampanii ustawiane odpowiednie ikonki miast. ustawienie odbywa się w 3 etapy :
+    // 1. dla wszystkich poprzednich etapów gry (jeżeli są) pobierane nazwy miast i ustawiane jako conqueredSprite.
+    // 2. dla bieżącego etapu sprawdzane jest czy requiresOrder = true. jeżeli tak to dla każdego miasta sprawdzane
+    //    walki po kolei jakie są wygrane, dla takich ustawiano conqueredSprite. pierwsza walka która nie jest wygrana 
+    //    jest ustawiana jako availableSprite. wszystkie następne dla tego etapu gry ustawiane jako unavailableSprite.
+    //    jeżeli requiresOrder = false to dla każdego miasta sprawdzane
+    //    walki po kolei jakie są wygrane, dla takich ustawiano conqueredSprite. a dla reszty availableSprite
+    // 3. dla reszty etapów gry pobierane nazwy miast i ustawiane jako unavailableSprite.
     public void UpdateCityMarkers()
     {
         if (HeroData.instance == null || ActiveStages == null ||
-        cityMarkersParent == null)
+            cityMarkersParent == null)
         {
             Debug.LogError("Missing campaign or marker references.");
             return;
         }
 
-
-        List<string> completedBattles = HeroData.instance.completedBattles;
         int campaignStage = HeroData.instance.campaignStage;
-        string heroCountry = HeroData.instance.heroCountry;
 
-        List<Image> cityMarkers = new List<Image>();
+        if (campaignStage < 1 || campaignStage > ActiveStages.Length)
+        {
+            Debug.LogError("Invalid campaign stage: " + campaignStage);
+            return;
+        }
 
-        // Zmiana etapów kampanii:
-        // każdy raz po przejściu do mapy sprawdzać jaki jest etap kampanii w HeroData
-        // z CampaignStage pobierać listę miast dla danego etapu i sprawdzać czy wszystkie miasta 
-        // wygrane. jeżeli tak to zmieniać etap kampanii na następny. 
-        // 
-        // Zmiana ikonek miast:
-        // po sprawdzeniu etapu kampanii ustawiane odpowiednie ikonki miast. ustawienie odbywa się w 3 etapy :
-        // 1. dla wszystkich poprzednich etapów gry (jeżeli są) pobierane nazwy miast i ustawiane jako conqueredSprite.
-        // 2. dla bieżącego etapu sprawdzane jest czy requiresOrder = true. jeżeli tak to dla każdego miasta sprawdzane
-        //    walki po kolei jakie są wygrane, dla takich ustawiano conqueredSprite. pierwsza walka która nie jest wygrana 
-        //    jest ustawiana jako availableSprite. wszystkie następne dla tego etapu gry ustawiane jako unavailableSprite.
-        //    jeżeli requiresOrder = false to dla każdego miasta sprawdzane
-        //    walki po kolei jakie są wygrane, dla takich ustawiano conqueredSprite. a dla reszty availableSprite
-        // 3. dla reszty etapów gry pobierane nazwy miast i ustawiane jako unavailableSprite.
+        for (int i = 0; i < ActiveStages.Length; i++)
+        {
+            CampaignStage stage = ActiveStages[i];
+
+            bool isPreviousStage = i < campaignStage - 1;
+            bool isCurrentStage = i == campaignStage - 1;
+
+            bool previousCitiesCompleted = true;
+
+            foreach (string city in stage.cities)
+            {
+                List<Image> cityMarkers = new List<Image>();
+
+                foreach (Transform marker in cityMarkersParent)
+                {
+                    if (marker.name.Contains(city))
+                    {
+                        Image image = marker.GetComponent<Image>();
+
+                        if (image != null)
+                            cityMarkers.Add(image);
+                    }
+                }
+
+                if (cityMarkers.Count == 0)
+                {
+                    Debug.LogError("No markers found for city: " + city);
+                    previousCitiesCompleted = false;
+                    continue;
+                }
+
+                // 1. Poprzednie etapy kampanii
+                if (isPreviousStage)
+                {
+                    foreach (Image marker in cityMarkers)
+                    {
+                        marker.sprite = conqueredSprite;
+                    }
+
+                    continue;
+                }
+
+                // 3. Przyszłe etapy kampanii
+                if (!isCurrentStage)
+                {
+                    foreach (Image marker in cityMarkers)
+                    {
+                        marker.sprite = unavailableSprite;
+                    }
+
+                    continue;
+                }
+
+                // 2. Bieżący etap kampanii
+                bool cityCompleted = true;
+                bool nextBattleAvailable = true;
+
+                foreach (Image marker in cityMarkers)
+                {
+                    if (IsBattleCompleted(marker.name))
+                    {
+                        marker.sprite = conqueredSprite;
+                    }
+                    else
+                    {
+                        cityCompleted = false;
+
+                        if (!stage.requiresOrder)
+                        {
+                            marker.sprite = availableSprite;
+                        }
+                        else if (previousCitiesCompleted && nextBattleAvailable)
+                        {
+                            marker.sprite = availableSprite;
+                            nextBattleAvailable = false;
+                        }
+                        else
+                        {
+                            marker.sprite = unavailableSprite;
+                        }
+                    }
+                }
+
+                if (!cityCompleted)
+                    previousCitiesCompleted = false;
+            }
+        }
+    }
+
+
+    public void CheckCampaignStage()
+    {
+        CampaignStage stage = ActiveStages[HeroData.instance.campaignStage - 1];
+
+        foreach (string city in stage.cities)
+        {
+            bool cityHasMarkers = false;
+
+            foreach (Transform marker in cityMarkersParent)
+            {
+                if (!marker.name.Contains(HeroData.instance.heroCountry + city))
+                    continue;
+
+                cityHasMarkers = true;
+
+                if (!IsBattleCompleted(marker.name))
+                    return;
+            }
+
+            if (!cityHasMarkers)
+            {
+                Debug.LogError("No markers found for city: " + city);
+                return;
+            }
+        }
+
+        if (HeroData.instance.campaignStage < ActiveStages.Length)
+        {
+            HeroData.instance.campaignStage++;
+
+            Debug.Log("Campaign stage increased to: " +
+                      HeroData.instance.campaignStage);
+        }
+        else
+        {
+            Debug.Log("Final campaign stage completed.");
+        }
     }
 
     // Update is called once per frame
