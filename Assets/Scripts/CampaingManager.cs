@@ -64,7 +64,7 @@ public class CampaingManager : MonoBehaviour
         return null;
     }
 
-    public Transform GetFightOnClick(GameObject city)
+    public void GetFightOnClick(GameObject city)
     {
         List<Transform> cityMarkers = GetCityMarkers(city.name);
         Transform cityMarker = GetFirstAvailableFight(cityMarkers);
@@ -74,8 +74,6 @@ public class CampaingManager : MonoBehaviour
         HeroData.instance.currentBattle = cityMarker.name;
         SceneManager.LoadScene("BattleScene");
         }
-
-        return null;
     }
 
 
