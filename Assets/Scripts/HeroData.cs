@@ -20,7 +20,7 @@ public class HeroData
 
     public static HeroData instance;
 
-    public Sprite heroImage;
+    [NonSerialized] public Sprite heroImage;
 
    
 }

@@ -64,7 +64,7 @@ public class CampaingManager : MonoBehaviour
         return null;
     }
 
-    public void GetFightOnClick(GameObject city)
+    public void GetFightOnClick(UnityEngine.GameObject city)
     {
         List<Transform> cityMarkers = GetCityMarkers(city.name);
         Transform cityMarker = GetFirstAvailableFight(cityMarkers);
