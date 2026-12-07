@@ -69,10 +69,10 @@ public class CampaingManager : MonoBehaviour
         List<Transform> cityMarkers = GetCityMarkers(city.name);
         Transform cityMarker = GetFirstAvailableFight(cityMarkers);
 
-        if(cityMarker == null)
+        if(cityMarker != null)
         {
-        HeroData.instance.currentBattle = cityMarker;
-            SceneManager.LoadScene("BattleScene");
+        HeroData.instance.currentBattle = cityMarker.name;
+        SceneManager.LoadScene("BattleScene");
         }
 
         return null;
