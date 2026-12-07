@@ -16,7 +16,8 @@ public class GameManager : MonoBehaviour
             heroRenderer = hero.GetComponent<SpriteRenderer>();
             if(HeroData.instance != null)
             {
-                heroRenderer.sprite = FindFirstObjectByType<HeroSelectionController>().GetHeroSprite(HeroData.instance.heroName);
+                //heroRenderer.sprite = FindFirstObjectByType<HeroSelectionController>().GetHeroSprite(HeroData.instance.heroName);
+                heroRenderer.sprite = HeroData.instance.heroImage;
                 hero.SetActive(true);
             }
         }
