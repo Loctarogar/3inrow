@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class CampaingManager : MonoBehaviour
@@ -66,9 +67,17 @@ public class CampaingManager : MonoBehaviour
     public Transform GetFightOnClick(GameObject city)
     {
         List<Transform> cityMarkers = GetCityMarkers(city.name);
-        
-        return GetFirstAvailableFight(cityMarkers);
+        Transform cityMarker = GetFirstAvailableFight(cityMarkers);
+
+        if(cityMarker == null)
+        {
+        HeroData.instance.currentBattle = cityMarker;
+            SceneManager.LoadScene("BattleScene");
+        }
+
+        return null;
     }
+
 
     public void InitializeCampaign()
     {

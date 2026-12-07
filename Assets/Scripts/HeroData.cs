@@ -14,6 +14,7 @@ public class HeroData
     public int heroProtection;
     public string heroCountry;
     public int campaignStage = 1;
+    public Transform currentBattle;
 
     public List<string> completedBattles = new List<string>();
 
