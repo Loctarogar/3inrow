@@ -29,6 +29,47 @@ public class CampaingManager : MonoBehaviour
         return HeroData.instance.completedBattles.Contains(markerName);
     }
 
+    public List<Transform> GetCityMarkers(string cityMarkerName)
+    {
+        List<Transform> cityMarkers = new List<Transform>();
+        foreach (Transform marker in cityMarkersParent)
+        { 
+            if (marker.gameObject.name.Contains(cityMarkerName) )
+            {
+                cityMarkers.Add(marker);
+            }
+        }
+
+        cityMarkers.Sort((a, b) => a.name.CompareTo(b.name));
+
+        return cityMarkers;
+    }
+
+    public bool IsBattleAvailable(Transform marker)
+    {
+        return marker.GetComponent<Image>().sprite == availableSprite;
+    }
+
+    public Transform GetFirstAvailableFight(List<Transform> cityMarkers)
+    {
+        foreach (Transform marker in cityMarkers)
+        { 
+            if(IsBattleAvailable(marker))
+            {
+                return marker;
+            }
+        }
+
+        return null;
+    }
+
+    public Transform GetFightOnClick(GameObject city)
+    {
+        List<Transform> cityMarkers = GetCityMarkers(city.name);
+        
+        return GetFirstAvailableFight(cityMarkers);
+    }
+
     public void InitializeCampaign()
     {
         if (HeroData.instance == null)
