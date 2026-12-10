@@ -1262,6 +1262,15 @@ MonoBehaviour:
     specialAbilities: []
     warlordImage: {fileID: -5546821470532537078, guid: 92850a1f32ab53646b05c3887c261b7b, type: 3}
   mechanisWarlords:
+  - warlordName: Azraka
+    warlordCountry: Mechanis
+    warlordCity: Ferrum
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: 4587275226743050551, guid: d1c41dd4187ddb84f88def478e0cd712, type: 3}
   - warlordName: 
     warlordCountry: 
     warlordCity: 
@@ -1379,24 +1388,15 @@ MonoBehaviour:
     warlordProtection: 0
     specialAbilities: []
     warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+  - warlordName: Darius Krov
+    warlordCountry: Mechanis
+    warlordCity: Tharion
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
-    specialAbilities: []
-    warlordImage: {fileID: 0}
+    warlordImage: {fileID: -2538855106773963650, guid: 98d9aaaa298605c46a0f5b48cbeb3104, type: 3}
   - warlordName: 
     warlordCountry: 
     warlordCity: 
