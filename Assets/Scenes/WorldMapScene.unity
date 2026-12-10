@@ -1271,123 +1271,123 @@ MonoBehaviour:
     warlordProtection: 1
     specialAbilities: []
     warlordImage: {fileID: 4587275226743050551, guid: d1c41dd4187ddb84f88def478e0cd712, type: 3}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+  - warlordName: Aldrik Storm
+    warlordCountry: Mechanis
+    warlordCity: Brannor
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: -970326540794811968, guid: 6d2718eca39603a42b4b8ec7515374fd, type: 3}
+  - warlordName: Draven Molt
+    warlordCountry: Mechanis
+    warlordCity: Varkos
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: 1188071012033790879, guid: 7852b920d1678294faaf136ce5efb39e, type: 3}
+  - warlordName: Cassiana Mordvek
+    warlordCountry: Mechanis
+    warlordCity: Caldor
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: 6298846611354070911, guid: 87e857df4cd0bdf4ea81b20c9297db5e, type: 3}
+  - warlordName: Harkon Blacksteel
+    warlordCountry: Mechanis
+    warlordCity: Thornix
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: 8206698645321312471, guid: e596ec82dbf76ee48a49454b4930c0bb, type: 3}
+  - warlordName: Gromm Valtar
+    warlordCountry: Mechanis
+    warlordCity: Orgrim
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: -4754278691022425833, guid: 403ede5a0c4bc1b49b0cac23c98caf97, type: 3}
+  - warlordName: Zarek Durn
+    warlordCountry: Mechanis
+    warlordCity: Dredan
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: -907782727982424506, guid: a36f38c4d5809df49bd4f6850068c525, type: 3}
+  - warlordName: Morvana Keld
+    warlordCountry: Mechanis
+    warlordCity: Keldran
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: 5231736405433014843, guid: 5413633163b5f8549ad885a2a9d250f1, type: 3}
+  - warlordName: Edric Stahlberg
+    warlordCountry: Mechanis
+    warlordCity: Eorvon
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: 561904261887953498, guid: 838753dda5524194e949adf5a44c5e48, type: 3}
+  - warlordName: Ragnar Volgrim
+    warlordCountry: Mechanis
+    warlordCity: Zorvik
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: 4090856596525497038, guid: 81955ee8db9317746a0817019663c8b4, type: 3}
+  - warlordName: Vaelor Duskryn
+    warlordCountry: Mechanis
+    warlordCity: Nerath
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: -3183655928638343154, guid: 58aa930cac9aacc44a83e6d8be2cb2d5, type: 3}
+  - warlordName: Kraveth Dornik
+    warlordCountry: Mechanis
+    warlordCity: Vulkor
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: -9199304448208469643, guid: ef5a9a400b287ce4ba17fdfc1a3b0395, type: 3}
+  - warlordName: Borak Grimjaw
+    warlordCountry: Mechanis
+    warlordCity: Gorath
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: 7634495174652865939, guid: 4aed85fc1edf507448f9d7989b7e512e, type: 3}
+  - warlordName: Tharvek Dorn
+    warlordCountry: Mechanis
+    warlordCity: Kragar
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
+    warlordImage: {fileID: -5882460836871793800, guid: 4f0d195ddb86862459d27626c74b92d1, type: 3}
   - warlordName: Darius Krov
     warlordCountry: Mechanis
     warlordCity: Tharion
@@ -1397,105 +1397,105 @@ MonoBehaviour:
     warlordProtection: 1
     specialAbilities: []
     warlordImage: {fileID: -2538855106773963650, guid: 98d9aaaa298605c46a0f5b48cbeb3104, type: 3}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+  - warlordName: Oskara Feld
+    warlordCountry: Mechanis
+    warlordCity: Eldwyn
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: 1396042117176043842, guid: 31701e4a00b87104496ac69b7c21adac, type: 3}
+  - warlordName: Kordeka Ashborn
+    warlordCountry: Mechanis
+    warlordCity: Thalorien
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: 6409975118351790120, guid: b7cbdd575b486eb4cb7778c133a56c5c, type: 3}
+  - warlordName: Malvek Draven
+    warlordCountry: Mechanis
+    warlordCity: Aranthil
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: -7385426850601313038, guid: 88c0eb023b8caf0479181b2e6051140f, type: 3}
+  - warlordName: Merek Ironfist
+    warlordCountry: Mechanis
+    warlordCity: Nimbras
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: 5093515381855541160, guid: db4ecf79984dd0340992b2bee541d975, type: 3}
+  - warlordName: Torvik Stahl
+    warlordCountry: Mechanis
+    warlordCity: Velmora
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: 5651664605177863703, guid: 5f9aaa7aec5d0e848864ddac45ac1687, type: 3}
+  - warlordName: Othmar Greifen
+    warlordCountry: Mechanis
+    warlordCity: Ilyndor
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: -6765464577993658365, guid: ffd8f4b152f86e84fb1b53225cb97ae5, type: 3}
+  - warlordName: Gravik Sturn
+    warlordCountry: Mechanis
+    warlordCity: Mystral
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: 2048275032442250380, guid: b675256b5d79ff84a949f2070f832738, type: 3}
+  - warlordName: Varrek Sorn
+    warlordCountry: Mechanis
+    warlordCity: Caelion
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: 1892255574582153413, guid: 2a1b7dd7d565e4d40b5f6d74f3a79666, type: 3}
+  - warlordName: Rudek Varnholt
+    warlordCountry: Mechanis
+    warlordCity: Lunareth
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: -2481166806191119615, guid: ceae4e2242da818429f2b902068be68b, type: 3}
+  - warlordName: Ragnor Vex
+    warlordCountry: Mechanis
+    warlordCity: Sylvaris
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
-  - warlordName: 
-    warlordCountry: 
-    warlordCity: 
-    warlordHealth: 0
-    warlordAttack: 0
-    warlordMagic: 0
-    warlordProtection: 0
+    warlordImage: {fileID: -4913647964559859917, guid: 90f61983f13c9d34d8c367191e6a6070, type: 3}
+  - warlordName: Theron Krieg
+    warlordCountry: Mechanis
+    warlordCity: Aetheris
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
     specialAbilities: []
-    warlordImage: {fileID: 0}
+    warlordImage: {fileID: 8521820755403102809, guid: 6dc586f0cbd60f0428b4aa12eda577be, type: 3}
   currentWarlord:
     warlordName: 
     warlordCountry: 
