@@ -5805,6 +5805,7 @@ MonoBehaviour:
   unavailableSprite: {fileID: 21300000, guid: d96bc6287d0e8aa47a799192f3843701, type: 3}
   mechanisCampaign: {fileID: 938454723}
   eldoriaCampaign: {fileID: 938454722}
+  warlordSelectionController: {fileID: 134306897}
 --- !u!4 &938454725
 Transform:
   m_ObjectHideFlags: 0
