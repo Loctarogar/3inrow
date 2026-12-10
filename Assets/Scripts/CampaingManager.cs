@@ -65,7 +65,7 @@ public class CampaingManager : MonoBehaviour
         return null;
     }
 
-    private void SetCurrnetWarlord(string cityName)
+    private void SetCurrentWarlord(string cityName)
     {
         if (warlordSelectionController == null)
         {
@@ -98,10 +98,10 @@ public class CampaingManager : MonoBehaviour
         if(cityMarker != null)
         {
         HeroData.instance.currentBattle = cityMarker.name;
+        SetCurrentWarlord(city.name);
         SceneManager.LoadScene("BattleScene");
         }
     }
-
 
     public void InitializeCampaign()
     {
