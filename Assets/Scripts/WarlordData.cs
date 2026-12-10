@@ -1,10 +1,18 @@
 ﻿using System;
+using UnityEngine;
 using System.Collections.Generic;
-using System.Text;
 
-namespace Assets.Scripts
+[System.Serializable]
+public class WarlordData
 {
-    internal class WarlordData
-    {
-    }
+    public string warlordName;
+    public string warlordCountry;
+    public string warlordCity;
+    public int warlordHealth;
+    public int warlordAttack;
+    public int warlordMagic;
+    public int warlordProtection;
+    public List<string> specialAbilities = new List<string>();
+    public static WarlordData instance;
+    public Sprite warlordImage;
 }
