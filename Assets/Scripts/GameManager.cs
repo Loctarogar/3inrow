@@ -3,10 +3,12 @@ using UnityEngine;
 public class GameManager : MonoBehaviour
 {
     [SerializeField] private GameObject hero;
+    [SerializeField] private GameObject warlord;
     [SerializeField] private GameObject boardBacground;
     [SerializeField] private GameObject crystalBoard;
 
     private SpriteRenderer heroRenderer;
+    private SpriteRenderer warlordRenderer;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -20,6 +22,13 @@ public class GameManager : MonoBehaviour
                 heroRenderer.sprite = HeroData.instance.heroImage;
                 hero.SetActive(true);
             }
+        }
+
+        if (warlord != null && WarlordData.instance != null)
+        {
+            warlordRenderer = warlord.GetComponent<SpriteRenderer>();
+            warlordRenderer.sprite = WarlordData.instance.warlordImage;
+            warlord.SetActive(true);
         }
 
         if (boardBacground != null)
