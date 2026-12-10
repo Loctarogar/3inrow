@@ -14,6 +14,7 @@ public class CampaingManager : MonoBehaviour
     [Header("Campaign References")]
     [SerializeField] private MechanisCampaign mechanisCampaign;
     [SerializeField] private EldoriaCampaign eldoriaCampaign;
+    [SerializeField] private WarlordSelectionController warlordSelectionController;
     public CampaignStage[] ActiveStages { get; private set; }
 
 
@@ -62,6 +63,31 @@ public class CampaingManager : MonoBehaviour
         }
 
         return null;
+    }
+
+    private void SetCurrnetWarlord(string cityName)
+    {
+        if (warlordSelectionController == null)
+        {
+            Debug.Log("warlord is null");
+            return;
+        }
+
+        WarlordData[] warlords = HeroData.instance.heroCountry == "Eldoria"
+            ? warlordSelectionController.eldoriaWarlords
+            : warlordSelectionController.mechanisWarlords;
+
+        foreach (WarlordData warlord in warlords)
+        {
+            if (warlord.warlordCity == cityName)
+            {
+                WarlordData.instance = warlord;
+                Debug.Log("warlord selected" + warlord.warlordName);
+                return;
+            }
+        }
+
+        Debug.Log("warlord not found");
     }
 
     public void GetFightOnClick(UnityEngine.GameObject city)
