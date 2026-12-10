@@ -997,6 +997,530 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 100896930}
   m_CullTransparentMesh: 1
+--- !u!1 &134306896
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 134306898}
+  - component: {fileID: 134306897}
+  m_Layer: 0
+  m_Name: WarlordManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &134306897
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 134306896}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f47bdd99cdfdc944092924370c73d180, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WarlordSelectionController
+  eldoriaWarlords:
+  - warlordName: Aelthir Vaeloran
+    warlordCountry: Eldoria
+    warlordCity: Aetheris
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: 2818659697081284627, guid: 77612d6f0b99722439fd9bf96ea526b0, type: 3}
+  - warlordName: Sylvarion Elarith
+    warlordCountry: Eldoria
+    warlordCity: Sylvaris
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -2015803056778181275, guid: e88b783240cd316439012afbbd1c57bc, type: 3}
+  - warlordName: Thaeriel Moonveil
+    warlordCountry: Eldoria
+    warlordCity: Caelion
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -6684424371682855095, guid: 619c224106b191044a2d8d903ee8a3a5, type: 3}
+  - warlordName: Caelthas Miravel
+    warlordCountry: Eldoria
+    warlordCity: Lunareth
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -7556696566648674702, guid: be8c59d007d5a1046bc812623c0b21d1, type: 3}
+  - warlordName: Itharion Lethwyn
+    warlordCountry: Eldoria
+    warlordCity: Mystral
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: 5322062960524431840, guid: fa7dbe6f356541b41b5a36ef6cc57055, type: 3}
+  - warlordName: Thalorien Myrthalas
+    warlordCountry: Eldoria
+    warlordCity: Thalorien
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -5341836688681610810, guid: ee21d2bcec0b52c45aee815a5d7a5249, type: 3}
+  - warlordName: Aerendir Valeth
+    warlordCountry: Eldoria
+    warlordCity: Eldwyn
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -6478889937437619846, guid: 4baa1270bb7ece34592e997d56e65c33, type: 3}
+  - warlordName: Aevandor Letharis
+    warlordCountry: Eldoria
+    warlordCity: Aranthil
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -7980100601638216891, guid: bb548f373ae6af3459f2a2040d413588, type: 3}
+  - warlordName: Nymeris Caelvorn
+    warlordCountry: Eldoria
+    warlordCity: Nimbras
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: 139178912352102785, guid: 92722ec7502eb174bb18379f1f0be2f4, type: 3}
+  - warlordName: Vaerith Solmaren
+    warlordCountry: Eldoria
+    warlordCity: Velmora
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: 6967329274965021614, guid: 611fa199401e9b545b041d7fb23a6777, type: 3}
+  - warlordName: Ilyrion Vaeskar
+    warlordCountry: Eldoria
+    warlordCity: Ilyndor
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -5143380052365250830, guid: 5a6ef68ba4ef3394b86f775e9bc6a343, type: 3}
+  - warlordName: Thaelion Everdawn
+    warlordCountry: Eldoria
+    warlordCity: Tharion
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -8995382555148923151, guid: ef0e19b30ad452a459b32c852746739a, type: 3}
+  - warlordName: Faeroth Mirathen
+    warlordCountry: Eldoria
+    warlordCity: Kragar
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: 6735014858280129336, guid: 814d24aeb2d787d479fd241f0f4097bf, type: 3}
+  - warlordName: Elarion Theswyn
+    warlordCountry: Eldoria
+    warlordCity: Eorvon
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -2971685984615296548, guid: 950dd4adc83876d4f8b63bd5b38cc144, type: 3}
+  - warlordName: Eltharion Veylith
+    warlordCountry: Eldoria
+    warlordCity: Keldran
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: 8508642237064233241, guid: c403368aee752a24187a0529b1931842, type: 3}
+  - warlordName: Caerwyn Thalvorn
+    warlordCountry: Eldoria
+    warlordCity: Brannor
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -6908073611271047383, guid: ce1e8f2aa4e8699438ea217019ec18cc, type: 3}
+  - warlordName: Oryndel Faerith
+    warlordCountry: Eldoria
+    warlordCity: Varkos
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -7067426701823019822, guid: 091ec0c634246dd4daf10a25b4388435, type: 3}
+  - warlordName: Maelthas Aravelle
+    warlordCountry: Eldoria
+    warlordCity: Zorvik
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: 5150793657416994436, guid: fe0ca72c05d089b489f776f859ebc1ca, type: 3}
+  - warlordName: Lyrandis Vaelthorn
+    warlordCountry: Eldoria
+    warlordCity: Nerath
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -7820085259356065920, guid: 813505692aea8984e9ef49290363d39a, type: 3}
+  - warlordName: Iskandrel Myrvale
+    warlordCountry: Eldoria
+    warlordCity: Vulkor
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -8339260084870739261, guid: 012ea60bb5b147e4890a8c44c32e2f3d, type: 3}
+  - warlordName: Syltharion Velmire
+    warlordCountry: Eldoria
+    warlordCity: Gorath
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -3155207740396148199, guid: 925b24c8653fc9549b8bc0688cbea40e, type: 3}
+  - warlordName: Saelwyn Dorathiel
+    warlordCountry: Eldoria
+    warlordCity: Caldor
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: 4059855276182441219, guid: 38dcd998a43064a4c9d9d15c1a2be59b, type: 3}
+  - warlordName: Faelric Aetherwyn
+    warlordCountry: Eldoria
+    warlordCity: Thornix
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -3968026244666700499, guid: c183682653d3b5c43b73fb91eeef0e6d, type: 3}
+  - warlordName: Theryndel Aelvaris
+    warlordCountry: Eldoria
+    warlordCity: Orgrim
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: 5705902851970719583, guid: 4e57bdb8124de654db5ecccac10e5bdc, type: 3}
+  - warlordName: Aethorin Meralys
+    warlordCountry: Eldoria
+    warlordCity: Dredan
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -3012713176358705968, guid: bed5a7e9965899c498be4347bb16a475, type: 3}
+  - warlordName: Aethrion Soltharis
+    warlordCountry: Eldoria
+    warlordCity: Ferrum
+    warlordHealth: 1
+    warlordAttack: 1
+    warlordMagic: 1
+    warlordProtection: 1
+    specialAbilities: []
+    warlordImage: {fileID: -5546821470532537078, guid: 92850a1f32ab53646b05c3887c261b7b, type: 3}
+  mechanisWarlords:
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  - warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+  currentWarlord:
+    warlordName: 
+    warlordCountry: 
+    warlordCity: 
+    warlordHealth: 0
+    warlordAttack: 0
+    warlordMagic: 0
+    warlordProtection: 0
+    specialAbilities: []
+    warlordImage: {fileID: 0}
+--- !u!4 &134306898
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 134306896}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.66832, y: -0.01563, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &143096115
 GameObject:
   m_ObjectHideFlags: 0
@@ -10906,3 +11430,4 @@ SceneRoots:
   - {fileID: 282260005}
   - {fileID: 1020470050}
   - {fileID: 938454725}
+  - {fileID: 134306898}
