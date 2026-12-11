@@ -74,8 +74,8 @@ public class CampaingManager : MonoBehaviour
         }
 
         WarlordData[] warlords = HeroData.instance.heroCountry == "Eldoria"
-            ? warlordSelectionController.eldoriaWarlords
-            : warlordSelectionController.mechanisWarlords;
+            ? warlordSelectionController.mechanisWarlords
+            : warlordSelectionController.eldoriaWarlords;
 
         foreach (WarlordData warlord in warlords)
         {
