@@ -426,7 +426,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 77442827}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 77442824}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &77442827
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -958,7 +970,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 100896933}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 100896930}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &100896933
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2164,7 +2188,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 211278565}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 211278562}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &211278565
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2811,7 +2847,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 314408047}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 314408044}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &314408047
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3206,7 +3254,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 502578802}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 502578799}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &502578802
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3552,7 +3612,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 581397360}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 581397357}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &581397360
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3673,7 +3745,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 625225488}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 625225485}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &625225488
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4370,7 +4454,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 720548766}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 720548763}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &720548766
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4491,7 +4587,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 748381970}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 748381967}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &748381970
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4974,7 +5082,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 826287962}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 826287959}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &826287962
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5444,7 +5564,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 880770089}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 880770086}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &880770089
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6190,7 +6322,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1013620356}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1013620353}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1013620356
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6598,7 +6742,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1148605026}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1148605023}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1148605026
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7290,7 +7446,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1279447517}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1279447514}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1279447517
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7972,7 +8140,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1368336689}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1368336686}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1368336689
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8335,7 +8515,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1403215086}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1403215083}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1403215086
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8981,7 +9173,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1624460814}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1624460811}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1624460814
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9177,7 +9381,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1664406369}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1664406366}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1664406369
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9673,7 +9889,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1833838443}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1833838440}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1833838443
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10081,7 +10309,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1889342386}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1889342383}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1889342386
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10202,7 +10442,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1914236073}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1914236070}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1914236073
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10323,7 +10575,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1914277926}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1914277923}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1914277926
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10855,7 +11119,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1948198646}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1948198643}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1948198646
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11263,7 +11539,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2001969962}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 2001969959}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2001969962
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11384,7 +11672,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2010063967}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 938454724}
+        m_TargetAssemblyTypeName: CampaingManager, Assembly-CSharp
+        m_MethodName: GetFightOnClick
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 2010063964}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2010063967
 MonoBehaviour:
   m_ObjectHideFlags: 0
