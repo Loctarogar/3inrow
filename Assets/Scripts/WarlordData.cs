@@ -7,7 +7,7 @@ public class WarlordData
 {
     public enum WarlordBehaviourProfile
     {
-        Aggresive,
+        Aggressive,
         Defensive,
         Tactical,
         Controller
