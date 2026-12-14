@@ -5,6 +5,13 @@ using System.Collections.Generic;
 [System.Serializable]
 public class WarlordData
 {
+    public enum WarlordBehaviourProfile
+    {
+        Aggresive,
+        Defensive,
+        Tactical,
+        Controller
+    }
     public string warlordName;
     public string warlordCountry;
     public string warlordCity;
@@ -15,4 +22,6 @@ public class WarlordData
     public List<string> specialAbilities = new List<string>();
     public static WarlordData instance;
     public Sprite warlordImage;
+
+    public WarlordBehaviourProfile BehaviourProfile;
 }

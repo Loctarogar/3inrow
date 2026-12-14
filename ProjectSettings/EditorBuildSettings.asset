@@ -27,5 +27,6 @@ EditorBuildSettings:
     path: Assets/Scenes/SavedHeroesScene.unity
     guid: 2d4045fa5f2d84f4994b4452795604e7
   m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 99f9c9493070a9d4c979a8fec7c5a8d3, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 3590b91b4603b465dbb4216d601bff33, type: 3}
   m_UseUCBPForAssetBundles: 0
