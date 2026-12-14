@@ -708,6 +708,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1680002062}
   - component: {fileID: 1680002061}
+  - component: {fileID: 1680002063}
   m_Layer: 0
   m_Name: Warlord
   m_TagString: Untagged
@@ -789,6 +790,35 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1680002063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1680002060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0038c16c34866b4f9e25c9c0dc0f7e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.BehaviorGraphAgent
+  m_Graph: {fileID: 6490938834384630262, guid: 2b684007a045ddb43aa51373d1d8f532, type: 2}
+  m_BlackboardVariableOverridesList:
+  - rid: 738277314134540356
+  m_OriginalGraph: {fileID: 6490938834384630262, guid: 2b684007a045ddb43aa51373d1d8f532, type: 2}
+  m_IsInitialised: 0
+  m_IsStarted: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 738277314134540356
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1
+          m_Value1: 0
+        Name: Self
+        m_Value: {fileID: 1680002060}
 --- !u!1 &1719964660
 GameObject:
   m_ObjectHideFlags: 0
