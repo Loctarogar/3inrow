@@ -42,7 +42,7 @@ public class GameManager : MonoBehaviour
             crystalBoard.SetActive(true);
     }
 
-    public void MakeMove()
+    public static void MakeMove()
     { 
         switch (isItHeroTurn)
         {
@@ -64,13 +64,13 @@ public class GameManager : MonoBehaviour
 
     }
 
-    public void EndHeroTurn()
+    public static void EndHeroTurn()
     {
         isItHeroTurn = false;
         MakeMove();
     }
 
-    public void EndWarlordTurn()
+    public static void EndWarlordTurn()
     {
         isItHeroTurn = true;
         MakeMove();
