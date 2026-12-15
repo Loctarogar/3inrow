@@ -42,9 +42,30 @@ public class GameManager : MonoBehaviour
             crystalBoard.SetActive(true);
     }
 
+    public void MakeMove()
+    { 
+        switch (isItHeroTurn)
+        {
+            case true:
+                HeroTurn();
+                break;
+            case false:
+                WarlordTurn();
+                break;
+        }
+    }
+
+    public void HeroTurn()
+    {
+
+    }
+    public void WarlordTurn()
+    {
+
+    }
+
     // Update is called once per frame
     void Update()
     {
-        
     }
 }
