@@ -25,7 +25,9 @@ public partial class EvaluateWarlordStrategyAction : Action
 
     protected override Status OnStart()
     {
-        switch(WarlordData.instance.BehaviourProfile)
+        Debug.Log("EvaluateWarlordStrategyAction executed");
+
+        switch (WarlordData.instance.BehaviourProfile)
         {
             case WarlordData.WarlordBehaviourProfile.Aggressive:
                 actionType = WarlordActionType.Attack;

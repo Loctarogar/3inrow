@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
@@ -9,6 +10,9 @@ public class GameManager : MonoBehaviour
 
     private SpriteRenderer heroRenderer;
     private SpriteRenderer warlordRenderer;
+
+    // true - bohater, false - general
+    private Boolean isItHeroTurn = true;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

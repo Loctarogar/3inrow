@@ -17,7 +17,6 @@ public class CampaingManager : MonoBehaviour
     [SerializeField] private WarlordSelectionController warlordSelectionController;
     public CampaignStage[] ActiveStages { get; private set; }
 
-
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Start()
     {
@@ -141,20 +140,6 @@ public class CampaingManager : MonoBehaviour
         Debug.Log("Campaign initialized: " + HeroData.instance.heroCountry + "Stages: " + ActiveStages.Length);
     }
 
-    // Zmiana etapów kampanii:
-    // każdy raz po przejściu do mapy sprawdzać jaki jest etap kampanii w HeroData
-    // z CampaignStage pobierać listę miast dla danego etapu i sprawdzać czy wszystkie miasta 
-    // wygrane. jeżeli tak to zmieniać etap kampanii na następny. 
-    // 
-    // Zmiana ikonek miast:
-    // po sprawdzeniu etapu kampanii ustawiane odpowiednie ikonki miast. ustawienie odbywa się w 3 etapy :
-    // 1. dla wszystkich poprzednich etapów gry (jeżeli są) pobierane nazwy miast i ustawiane jako conqueredSprite.
-    // 2. dla bieżącego etapu sprawdzane jest czy requiresOrder = true. jeżeli tak to dla każdego miasta sprawdzane
-    //    walki po kolei jakie są wygrane, dla takich ustawiano conqueredSprite. pierwsza walka która nie jest wygrana 
-    //    jest ustawiana jako availableSprite. wszystkie następne dla tego etapu gry ustawiane jako unavailableSprite.
-    //    jeżeli requiresOrder = false to dla każdego miasta sprawdzane
-    //    walki po kolei jakie są wygrane, dla takich ustawiano conqueredSprite. a dla reszty availableSprite
-    // 3. dla reszty etapów gry pobierane nazwy miast i ustawiane jako unavailableSprite.
     public void UpdateCityMarkers()
     {
         if (HeroData.instance == null || ActiveStages == null ||
