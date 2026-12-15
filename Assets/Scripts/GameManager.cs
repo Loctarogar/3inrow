@@ -55,11 +55,11 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    public void HeroTurn()
+    public static void HeroTurn()
     {
 
     }
-    public void WarlordTurn()
+    public static void WarlordTurn()
     {
 
     }

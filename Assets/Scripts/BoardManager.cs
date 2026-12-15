@@ -44,6 +44,8 @@ public class BoardManager : MonoBehaviour
     private Crystal selectedCrystal;
 
     private int comboLevel = 0;
+    private HashSet<Vector2Int> currentMatch = new HashSet<Vector2Int>();
+    private int currentMatchPoints;
 
     void Start()
     {
@@ -557,6 +559,35 @@ public class BoardManager : MonoBehaviour
         Debug.Log("Uzupełniono puste pola nowymi kryształami.");
     }
 
+    private void FindBestMatchOnBoard()
+    {
+        currentMatch.Clear();
+        currentMatchPoints = 0;
+
+        for (int x = 0; x < Width; x++)
+        {
+            for (int y = 0; y < Height; y++)
+            {
+                matchedPositions.Clear();
+
+                if (!FindAllMatchesAt(x, y))
+                    continue;
+
+                ExpandMatches();
+
+                int points = matchedPositions.Count;
+
+                if (points > currentMatchPoints)
+                {
+                    currentMatch.Clear();
+                    currentMatch.UnionWith(matchedPositions);
+                    currentMatchPoints = points;
+                }
+            }
+        }
+
+        matchedPositions.Clear();
+    }
     void Update()
     {
         
