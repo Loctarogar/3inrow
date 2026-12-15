@@ -64,6 +64,17 @@ public class GameManager : MonoBehaviour
 
     }
 
+    public void EndHeroTurn()
+    {
+        isItHeroTurn = false;
+        MakeMove();
+    }
+
+    public void EndWarlordTurn()
+    {
+        isItHeroTurn = true;
+        MakeMove();
+    }
     // Update is called once per frame
     void Update()
     {

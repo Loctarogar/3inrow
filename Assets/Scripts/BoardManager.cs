@@ -377,6 +377,8 @@ public class BoardManager : MonoBehaviour
 
             matchedPositions.Clear();
         }
+
+        GameManager.EndHeroTurn();
     }
 
     private bool FindMatchesAt(int x, int y, bool horizontal)
