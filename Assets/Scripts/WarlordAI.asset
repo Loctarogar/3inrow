@@ -30,7 +30,8 @@ MonoBehaviour:
   m_Nodes:
   - rid: 738277287275004088
   - rid: 738277314134540357
-  m_VersionTimestamp: 639328800757569612
+  - rid: 738277336133140549
+  m_VersionTimestamp: 639329630927140105
   m_SerializedVersion: 3
   m_DebugInfo: {fileID: -1532354980394028944}
   m_RuntimeGraph: {fileID: 6490938834384630262}
@@ -70,6 +71,17 @@ MonoBehaviour:
         m_SerializableType: Unity.Behavior.LogMessageToConsoleAction+LogType, Unity.Behavior,
           Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       Tooltip: 
+    NamedChildren: []
+    IsPlaceholder: 0
+  - Name: Evaluate Warlord Strategy
+    Story: Evaluate the current battle state, read the Warlord's behaviour profile
+      and available special abilities, and determine the best action for the Warlord.
+    RuntimeTypeString: EvaluateWarlordStrategyAction, Assembly-CSharp, Version=0.0.0.0,
+      Culture=neutral, PublicKeyToken=null
+    RuntimeTypeID:
+      m_Value0: 11315966773914514089
+      m_Value1: 17658538788969617824
+    Variables: []
     NamedChildren: []
     IsPlaceholder: 0
   m_Blackboards: []
@@ -195,6 +207,42 @@ MonoBehaviour:
           m_Value1: 0
         Name: 
         m_Value: 0
+    - rid: 738277336133140549
+      type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
+      data:
+        Position: {x: -58.05009, y: 129.25}
+        ID:
+          m_Value0: 16767502227843427799
+          m_Value1: 8608862545141866225
+        Parents: []
+        PortModels:
+        - rid: 738277336133140550
+        - rid: 738277336133140551
+        NodeType:
+          m_SerializableType: EvaluateWarlordStrategyAction, Assembly-CSharp, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        NodeTypeID:
+          m_Value0: 11315966773914514089
+          m_Value1: 17658538788969617824
+        m_FieldValues: []
+    - rid: 738277336133140550
+      type: {class: PortModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        m_Name: InputPort
+        m_PortDataFlowType: 0
+        m_IsFloating: 0
+        m_NodeModel:
+          rid: 738277336133140549
+        m_Connections: []
+    - rid: 738277336133140551
+      type: {class: PortModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        m_Name: OutputPort
+        m_PortDataFlowType: 1
+        m_IsFloating: 0
+        m_NodeModel:
+          rid: 738277336133140549
+        m_Connections: []
 --- !u!114 &3854923687924787756
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -261,8 +309,8 @@ MonoBehaviour:
           rid: 738277287275004092
         BlackboardGroupReferences: []
         Root:
-          rid: 738277314134540368
-        m_VersionTimestamp: 639328800757569612
+          rid: 738277336133140552
+        m_VersionTimestamp: 639329630927140105
     - rid: 738277287275004092
       type: {class: BlackboardReference, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -273,8 +321,8 @@ MonoBehaviour:
       type: {class: Blackboard, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         m_Variables:
-        - rid: 738277314134540370
-    - rid: 738277314134540368
+        - rid: 738277336133140554
+    - rid: 738277336133140552
       type: {class: Start, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -285,10 +333,10 @@ MonoBehaviour:
         m_Parent:
           rid: -2
         m_Child:
-          rid: 738277314134540369
+          rid: 738277336133140553
         Repeat: 1
         AllowMultipleRepeatsPerTick: 0
-    - rid: 738277314134540369
+    - rid: 738277336133140553
       type: {class: LogMessageToConsoleAction, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -297,12 +345,12 @@ MonoBehaviour:
         Graph:
           rid: 738277287275004091
         m_Parent:
-          rid: 738277314134540368
+          rid: 738277336133140552
         Message:
-          rid: 738277314134540371
+          rid: 738277336133140555
         LogLevel:
-          rid: 738277314134540372
-    - rid: 738277314134540370
+          rid: 738277336133140556
+    - rid: 738277336133140554
       type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
@@ -310,7 +358,7 @@ MonoBehaviour:
           m_Value1: 0
         Name: Self
         m_Value: {fileID: 0}
-    - rid: 738277314134540371
+    - rid: 738277336133140555
       type: {class: 'BlackboardVariable`1[[System.String, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
@@ -318,7 +366,7 @@ MonoBehaviour:
           m_Value1: 0
         Name: 
         m_Value: WarlordAI started
-    - rid: 738277314134540372
+    - rid: 738277336133140556
       type: {class: 'BlackboardVariable`1[[Unity.Behavior.LogMessageToConsoleAction/LogType, Unity.Behavior]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:

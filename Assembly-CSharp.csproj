@@ -60,6 +60,7 @@
     <Compile Include="Assets\Scripts\CityAnchorsManager.cs" />
     <Compile Include="Assets\Scripts\CampaingManager.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark02.cs" />
+    <Compile Include="Assets\Scripts\WarlordAIScripts\EvaluateWarlordStrategyAction.cs" />
     <Compile Include="Assets\Scripts\CountryBackground.cs" />
     <Compile Include="Assets\Scripts\SavedHeroController.cs" />
     <Compile Include="Assets\Scripts\Campaign\CampaignStage.cs" />
