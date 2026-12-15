@@ -74,6 +74,10 @@ public class Crystal : MonoBehaviour
 
     private void Update()
     {
+        if (GameManager.isItHeroTurn == false)
+        {
+            return;
+        }
         if (GetPointerDown(out Vector2 pointerPosition))
         {
             HandlePointerDown(pointerPosition);
