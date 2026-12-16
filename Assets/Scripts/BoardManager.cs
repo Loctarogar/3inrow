@@ -581,6 +581,7 @@ public class BoardManager : MonoBehaviour
             GameManager.EndWarlordTurn();
             yield break;
         }
+        yield return new WaitForSeconds(0.3f);
 
         foreach (Vector2Int position in currentMatch)
         {
@@ -594,14 +595,17 @@ public class BoardManager : MonoBehaviour
         }
 
         currentMatch.Clear();
+        yield return new WaitForSeconds(0.3f);
 
         DropCrystals();
+        yield return new WaitForSeconds(0.3f);
         FillEmptySpaces();
 
         yield return new WaitForSeconds(0.3f);
 
         Debug.Log("EndWarlordTurn");
         GameManager.EndWarlordTurn();
+        yield return new WaitForSeconds(0.3f);
     }
     void Update()
     {

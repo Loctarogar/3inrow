@@ -64,7 +64,7 @@ public class GameManager : MonoBehaviour
     public static void WarlordTurn()
     {
         BoardManager boardManager = FindFirstObjectByType<BoardManager>();
-        boardManager.WarlordMove();
+        boardManager.StartCoroutine(boardManager.WarlordMove());
     }
 
     public static void EndHeroTurn()
