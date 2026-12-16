@@ -559,7 +559,7 @@ public class BoardManager : MonoBehaviour
         Debug.Log("Uzupełniono puste pola nowymi kryształami.");
     }
 
-    private void FindBestMatchOnBoard()
+    public void FindBestMatchOnBoard()
     {
         currentMatch.Clear();
         currentMatchPoints = 0;
@@ -587,6 +587,36 @@ public class BoardManager : MonoBehaviour
         }
 
         matchedPositions.Clear();
+    }
+    public IEnumerator WarlordMove()
+    {
+        FindBestMatchOnBoard();
+
+        if (currentMatch.Count == 0)
+        {
+            GameManager.EndWarlordTurn();
+            yield break;
+        }
+
+        foreach (Vector2Int position in currentMatch)
+        {
+            Crystal crystal = crystals[position.x, position.y];
+
+            if (crystal != null)
+                Destroy(crystal.gameObject);
+
+            crystals[position.x, position.y] = null;
+            board[position.x, position.y] = CrystalType.Empty;
+        }
+
+        currentMatch.Clear();
+
+        DropCrystals();
+        FillEmptySpaces();
+
+        yield return new WaitForSeconds(0.3f);
+
+        GameManager.EndWarlordTurn();
     }
     void Update()
     {
