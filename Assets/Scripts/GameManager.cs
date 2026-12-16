@@ -47,9 +47,11 @@ public class GameManager : MonoBehaviour
         switch (isItHeroTurn)
         {
             case true:
+                Debug.Log("hero move");
                 HeroTurn();
                 break;
             case false:
+                Debug.Log("warlord move");
                 WarlordTurn();
                 break;
         }

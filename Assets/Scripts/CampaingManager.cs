@@ -68,7 +68,6 @@ public class CampaingManager : MonoBehaviour
     {
         if (warlordSelectionController == null)
         {
-            Debug.Log("warlord is null");
             return;
         }
 
@@ -81,12 +80,10 @@ public class CampaingManager : MonoBehaviour
             if (warlord.warlordCity == cityName)
             {
                 WarlordData.instance = warlord;
-                Debug.Log("warlord selected" + warlord.warlordName);
                 return;
             }
         }
 
-        Debug.Log("warlord not found");
     }
 
     public void GetFightOnClick(UnityEngine.GameObject city)
@@ -106,7 +103,6 @@ public class CampaingManager : MonoBehaviour
     {
         if (HeroData.instance == null)
         {
-            Debug.LogError("HeroData.instance is null");
             return;
         }
 
@@ -115,7 +111,6 @@ public class CampaingManager : MonoBehaviour
             case "Mechanis":
                 if (mechanisCampaign == null)
                 {
-                    Debug.LogError("MechanisCampaign reference is missing");
                     return;
                 }
 
@@ -125,7 +120,6 @@ public class CampaingManager : MonoBehaviour
             case "Eldoria":
                 if (eldoriaCampaign == null)
                 {
-                    Debug.LogError("EldoriaCampaign reference is missing");
                     return;
                 }
 
@@ -133,11 +127,9 @@ public class CampaingManager : MonoBehaviour
                 break;
 
             default:
-                Debug.LogError("Uncknown hero country");
                 return;
         }
 
-        Debug.Log("Campaign initialized: " + HeroData.instance.heroCountry + "Stages: " + ActiveStages.Length);
     }
 
     public void UpdateCityMarkers()
@@ -145,7 +137,6 @@ public class CampaingManager : MonoBehaviour
         if (HeroData.instance == null || ActiveStages == null ||
             cityMarkersParent == null)
         {
-            Debug.LogError("Missing campaign or marker references.");
             return;
         }
 
@@ -153,7 +144,6 @@ public class CampaingManager : MonoBehaviour
 
         if (campaignStage < 1 || campaignStage > ActiveStages.Length)
         {
-            Debug.LogError("Invalid campaign stage: " + campaignStage);
             return;
         }
 
@@ -183,7 +173,6 @@ public class CampaingManager : MonoBehaviour
 
                 if (cityMarkers.Count == 0)
                 {
-                    Debug.LogError("No markers found for city: " + city);
                     previousCitiesCompleted = false;
                     continue;
                 }
@@ -268,7 +257,6 @@ public class CampaingManager : MonoBehaviour
 
             if (!cityHasMarkers)
             {
-                Debug.LogError("No markers found for city: " + city);
                 return;
             }
         }
@@ -277,8 +265,6 @@ public class CampaingManager : MonoBehaviour
         {
             HeroData.instance.campaignStage++;
 
-            Debug.Log("Campaign stage increased to: " +
-                      HeroData.instance.campaignStage);
         }
         else
         {

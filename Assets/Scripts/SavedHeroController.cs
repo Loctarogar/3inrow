@@ -40,7 +40,6 @@ public class SavedHeroController : MonoBehaviour
 
             if (hero != null)
             {
-                Debug.Log("current hero is not null");
                 currentSlot = i;
                 return hero;
             }
@@ -61,7 +60,6 @@ public class SavedHeroController : MonoBehaviour
 
             if (hero != null)
             {
-                Debug.Log("current hero is not null");
                 currentSlot = i;
                 return hero;
             }
@@ -102,7 +100,6 @@ public class SavedHeroController : MonoBehaviour
                 return heroSprites[7];
 
             default:
-                Debug.LogError("Nie znaleziono portretu: " + heroName);
                 return null;
         }
     }
@@ -122,15 +119,6 @@ public class SavedHeroController : MonoBehaviour
     private void Start()
     {
         HeroData hero = GetFirstHero();
-
-        if (hero == null)
-        {
-            Debug.Log("Nie znaleziono zapisanych bohaterów.");
-        }
-        else
-        {
-            Debug.Log("Wczytano bohatera: " + hero.heroName);
-        }
 
         DisplayHero(hero);
     }
@@ -161,7 +149,6 @@ public class SavedHeroController : MonoBehaviour
 
         if(loadHero == null)
         {
-            Debug.Log("Nie udało się załadować");
 
             return;
         }
@@ -179,6 +166,5 @@ public class SavedHeroController : MonoBehaviour
         HeroData hero = GetFirstHero();
         DisplayHero(hero);
 
-        Debug.Log("hero deleted");
     }
 }

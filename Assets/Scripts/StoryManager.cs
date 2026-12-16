@@ -25,15 +25,6 @@ public class StoryManager : MonoBehaviour
     {
         if (ShowFinalImage)
         {
-            Debug.Log(HeroData.instance.heroCountry);
-            Debug.Log(HeroData.instance.heroAttack);
-            Debug.Log(HeroData.instance.heroDamage);
-            Debug.Log(HeroData.instance.heroDescription);
-            Debug.Log(HeroData.instance.heroHealth);
-            Debug.Log(HeroData.instance.heroImage);
-            Debug.Log(HeroData.instance.heroMagic);
-            Debug.Log(HeroData.instance.heroName);
-            Debug.Log(HeroData.instance.heroProtection);
 
             if (HeroData.instance.heroCountry == "Mechanis")
             {
@@ -76,7 +67,6 @@ public class StoryManager : MonoBehaviour
 
     public void ShowImage()
     {
-        Debug.Log(currentImageIndex);
         storyImage.sprite = storyImages[currentImageIndex];
         storyText.text = storyTexts[currentImageIndex];
         storyTextBackground.text = storyTexts[currentImageIndex];

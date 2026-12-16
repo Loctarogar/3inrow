@@ -75,7 +75,6 @@ public class BoardManager : MonoBehaviour
 
         if (crystal == null)
         {
-            Debug.LogError("crystalPrefab krysztalu nie zawiera komponentu Crystal");
             Destroy(crystalObject );
 
             return null;
@@ -188,14 +187,12 @@ public class BoardManager : MonoBehaviour
         if (selectedCrystal == null)
         {
             selectedCrystal = crystal;
-            Debug.Log("Pierwszy kryształ");
             return;
         }
 
         if (selectedCrystal == crystal)
         {
             selectedCrystal = null;
-            Debug.Log("Anulowano wybór");
             return;
         }
 
@@ -205,7 +202,6 @@ public class BoardManager : MonoBehaviour
         if (distanceX + distanceY == 1)
         {
             StartCoroutine(SwapCrystals(selectedCrystal, crystal));
-            Debug.Log("Drugi kryształ");
         }
 
         selectedCrystal = null;
@@ -302,7 +298,6 @@ public class BoardManager : MonoBehaviour
         }
 
         comboLevel = 1;
-        Debug.Log($"Poziom combo: {comboLevel}");
 
         // Szukamy połączonych dopasowań, w tym T i L.
         ExpandMatches();
@@ -319,10 +314,6 @@ public class BoardManager : MonoBehaviour
 
             crystals[position.x, position.y] = null;
             board[position.x, position.y] = CrystalType.Empty;
-
-            Debug.Log(
-                $"Usunięto kryształ: X={position.x}, Y={position.y}"
-            );
         }
 
         matchedPositions.Clear();
@@ -354,15 +345,8 @@ public class BoardManager : MonoBehaviour
 
             comboLevel++;
 
-            Debug.Log($"Poziom combo: {comboLevel}");
-
 
             ExpandMatches();
-
-
-            Debug.Log(
-                $"Combo! Usuwam {matchedPositions.Count} kryształów."
-            );
 
             foreach (Vector2Int position in matchedPositions) 
             {
@@ -556,7 +540,6 @@ public class BoardManager : MonoBehaviour
             }
         }
 
-        Debug.Log("Uzupełniono puste pola nowymi kryształami.");
     }
 
     public void FindBestMatchOnBoard()
@@ -594,6 +577,7 @@ public class BoardManager : MonoBehaviour
 
         if (currentMatch.Count == 0)
         {
+            
             GameManager.EndWarlordTurn();
             yield break;
         }
@@ -616,6 +600,7 @@ public class BoardManager : MonoBehaviour
 
         yield return new WaitForSeconds(0.3f);
 
+        Debug.Log("EndWarlordTurn");
         GameManager.EndWarlordTurn();
     }
     void Update()

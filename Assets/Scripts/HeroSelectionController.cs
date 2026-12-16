@@ -25,7 +25,6 @@ public class HeroSelectionController : MonoBehaviour
         }
 
         SetHeroByIndeks(currentHeroIndex, currentHeroes);
-        Debug.Log(currentHeroIndex);
     }
     public void PreviousHero()
     {
@@ -40,7 +39,6 @@ public class HeroSelectionController : MonoBehaviour
         SetHeroByIndeks(currentHeroIndex, currentHeroes);
 
 
-        Debug.Log(currentHeroIndex);
     }
 
     public void SelectEldoria()
@@ -52,7 +50,6 @@ public class HeroSelectionController : MonoBehaviour
             hero.heroCountry = "Eldoria";
         }
 
-        Debug.Log(currentHeroes[currentHeroIndex].heroName);
     }
 
     public void SelectMechanis()
@@ -64,7 +61,6 @@ public class HeroSelectionController : MonoBehaviour
             hero.heroCountry = "Mechanis";
         }
 
-        Debug.Log(currentHeroes[currentHeroIndex].heroName);
     }
 
     public void SetHeroByIndeks(int heroIndeks, HeroData[] heroes)
@@ -148,7 +144,6 @@ public class HeroSelectionController : MonoBehaviour
                 return hero.heroImage;
         }
 
-        Debug.LogError("Hero sprite not found: " + heroName);
         return null;
     }
 
