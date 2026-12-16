@@ -63,7 +63,15 @@ public class GameManager : MonoBehaviour
     }
     public static void WarlordTurn()
     {
+        Debug.Log("WarlordTurn: START");
         BoardManager boardManager = FindFirstObjectByType<BoardManager>();
+        if (boardManager == null)
+        {
+            Debug.LogError("WarlordTurn: BoardManager NOT FOUND");
+            return;
+        }
+
+        Debug.Log("WarlordTurn: BoardManager FOUND");
         boardManager.StartCoroutine(boardManager.WarlordMove());
     }
 

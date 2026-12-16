@@ -44,7 +44,7 @@ public class BoardManager : MonoBehaviour
     private Crystal selectedCrystal;
 
     private int comboLevel = 0;
-    private HashSet<Vector2Int> currentMatch = new HashSet<Vector2Int>();
+    private List<Vector2Int> currentMatch = new List<Vector2Int>();
     private int currentMatchPoints;
 
     void Start()
@@ -551,39 +551,130 @@ public class BoardManager : MonoBehaviour
         {
             for (int y = 0; y < Height; y++)
             {
-                matchedPositions.Clear();
+                CrystalType type = board[x, y];
 
-                if (!FindAllMatchesAt(x, y))
+                if (type == CrystalType.Empty ||
+                    type == CrystalType.Universal)
                     continue;
 
-                ExpandMatches();
-
-                int points = matchedPositions.Count;
-
-                if (points > currentMatchPoints)
+                // Para pozioma
+                if (x + 1 < Width && board[x + 1, y] == type)
                 {
-                    currentMatch.Clear();
-                    currentMatch.UnionWith(matchedPositions);
-                    currentMatchPoints = points;
+                    CheckWarlordMove(
+                        new Vector2Int(x, y),
+                        new Vector2Int(x + 1, y),
+                        type,
+                        true
+                    );
+                }
+
+                // Para pionowa
+                if (y + 1 < Height && board[x, y + 1] == type)
+                {
+                    CheckWarlordMove(
+                        new Vector2Int(x, y),
+                        new Vector2Int(x, y + 1),
+                        type,
+                        false
+                    );
                 }
             }
         }
+    }
 
-        matchedPositions.Clear();
+    private void CheckWarlordMove(
+        Vector2Int first,
+        Vector2Int second,
+        CrystalType type,
+        bool horizontal)
+    {
+        Vector2Int direction = horizontal
+            ? Vector2Int.right
+            : Vector2Int.up;
+
+        Vector2Int perpendicular = horizontal
+            ? Vector2Int.up
+            : Vector2Int.right;
+
+        Vector2Int[] targets =
+        {
+        first - direction,
+        second + direction
+    };
+
+        foreach (Vector2Int target in targets)
+        {
+            Vector2Int[] sources =
+            {
+            target + perpendicular,
+            target - perpendicular
+        };
+
+            foreach (Vector2Int source in sources)
+            {
+                if (!IsInsideBoard(source) || !IsInsideBoard(target))
+                    continue;
+
+                if (board[source.x, source.y] != type)
+                    continue;
+
+                currentMatch.Clear();
+                currentMatch.Add(source);
+                currentMatch.Add(target);
+                currentMatch.Add(first);
+                currentMatch.Add(second);
+
+                currentMatchPoints = 3;
+            }
+        }
+    }
+
+    private bool IsInsideBoard(Vector2Int position)
+    {
+        return position.x >= 0 && position.x < Width &&
+               position.y >= 0 && position.y < Height;
     }
     public IEnumerator WarlordMove()
     {
         FindBestMatchOnBoard();
 
-        if (currentMatch.Count == 0)
+        if (currentMatch.Count != 4)
         {
-            
             GameManager.EndWarlordTurn();
             yield break;
         }
-        yield return new WaitForSeconds(0.3f);
 
-        foreach (Vector2Int position in currentMatch)
+        Vector2Int source = currentMatch[0];
+        Vector2Int target = currentMatch[1];
+
+        Crystal first = crystals[source.x, source.y];
+        Crystal second = crystals[target.x, target.y];
+
+        // Zamiana typów
+        CrystalType tempType = board[source.x, source.y];
+        board[source.x, source.y] = board[target.x, target.y];
+        board[target.x, target.y] = tempType;
+
+        // Zamiana referencji
+        crystals[source.x, source.y] = second;
+        crystals[target.x, target.y] = first;
+
+        // Zamiana pozycji
+        Vector3 tempPosition = first.transform.position;
+        first.transform.position = second.transform.position;
+        second.transform.position = tempPosition;
+
+        first.Initialize(target.x, target.y, this);
+        second.Initialize(source.x, source.y, this);
+
+        yield return new WaitForSeconds(0.5f);
+
+        matchedPositions.Clear();
+
+        FindAllMatchesAt(target.x, target.y);
+        ExpandMatches();
+
+        foreach (Vector2Int position in matchedPositions)
         {
             Crystal crystal = crystals[position.x, position.y];
 
@@ -594,19 +685,19 @@ public class BoardManager : MonoBehaviour
             board[position.x, position.y] = CrystalType.Empty;
         }
 
+        matchedPositions.Clear();
         currentMatch.Clear();
+
         yield return new WaitForSeconds(0.3f);
 
         DropCrystals();
-        yield return new WaitForSeconds(0.3f);
         FillEmptySpaces();
 
         yield return new WaitForSeconds(0.3f);
 
-        Debug.Log("EndWarlordTurn");
         GameManager.EndWarlordTurn();
-        yield return new WaitForSeconds(0.3f);
     }
+
     void Update()
     {
         
