@@ -46,12 +46,10 @@ public class BoardManager : MonoBehaviour
     private int comboLevel = 0;
     private List<Vector2Int> currentMatch = new List<Vector2Int>();
     private int currentMatchPoints;
-
     void Start()
     {
         CreateBoard();
     }
-
     private Crystal CreateCrystal(int x, int y, CrystalType type)
     {
         GameObject crystalObject = Instantiate(
@@ -397,8 +395,7 @@ public class BoardManager : MonoBehaviour
             int checkX = horizontal ? i : x;
             int checkY = horizontal ? y : i;
 
-            if (board[checkX, checkY] != type &&
-    board[checkX, checkY] != CrystalType.Universal)
+            if (board[checkX, checkY] != type && board[checkX, checkY] != CrystalType.Universal)
                 break;
 
             count++;
@@ -409,8 +406,7 @@ public class BoardManager : MonoBehaviour
             int checkX = horizontal ? i : x;
             int checkY = horizontal ? y : i;
 
-            if (board[checkX, checkY] != type &&
-    board[checkX, checkY] != CrystalType.Universal)
+            if (board[checkX, checkY] != type && board[checkX, checkY] != CrystalType.Universal)
                 break;
 
             count++;
@@ -427,8 +423,7 @@ public class BoardManager : MonoBehaviour
             int checkX = horizontal ? min - 1 : x;
             int checkY = horizontal ? y : min - 1;
 
-            if (board[checkX, checkY] != type &&
-    board[checkX, checkY] != CrystalType.Universal)
+            if (board[checkX, checkY] != type && board[checkX, checkY] != CrystalType.Universal)
                 break;
 
             min--;
