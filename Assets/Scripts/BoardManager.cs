@@ -382,8 +382,7 @@ public class BoardManager : MonoBehaviour
     {
         CrystalType type = board[x, y];
 
-        if (type == CrystalType.Empty ||
-            type == CrystalType.Universal)
+        if (type == CrystalType.Empty)
         {
             return false;
         }
@@ -398,7 +397,8 @@ public class BoardManager : MonoBehaviour
             int checkX = horizontal ? i : x;
             int checkY = horizontal ? y : i;
 
-            if (board[checkX, checkY] != type)
+            if (board[checkX, checkY] != type &&
+    board[checkX, checkY] != CrystalType.Universal)
                 break;
 
             count++;
@@ -409,7 +409,8 @@ public class BoardManager : MonoBehaviour
             int checkX = horizontal ? i : x;
             int checkY = horizontal ? y : i;
 
-            if (board[checkX, checkY] != type)
+            if (board[checkX, checkY] != type &&
+    board[checkX, checkY] != CrystalType.Universal)
                 break;
 
             count++;
@@ -426,7 +427,8 @@ public class BoardManager : MonoBehaviour
             int checkX = horizontal ? min - 1 : x;
             int checkY = horizontal ? y : min - 1;
 
-            if (board[checkX, checkY] != type)
+            if (board[checkX, checkY] != type &&
+    board[checkX, checkY] != CrystalType.Universal)
                 break;
 
             min--;
@@ -437,7 +439,7 @@ public class BoardManager : MonoBehaviour
             int checkX = horizontal ? max + 1 : x;
             int checkY = horizontal ? y : max + 1;
 
-            if (board[checkX, checkY] != type)
+            if (board[checkX, checkY] != type && board[checkX, checkY] != CrystalType.Universal)
                 break;
 
             max++;
