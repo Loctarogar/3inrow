@@ -150,8 +150,19 @@ public class BoardManager : MonoBehaviour
         {
             availableTypes.Remove(board[x, y - 1]);
         }
+        CrystalType crystalNumber =
+        availableTypes[Random.Range(0, availableTypes.Count)];
 
-        return availableTypes[Random.Range(0, availableTypes.Count)];
+        if (crystalNumber == CrystalType.Universal)
+        {
+            CrystalType crystalNumber2 =
+                availableTypes[Random.Range(0, availableTypes.Count)];
+
+            if (crystalNumber2 != CrystalType.Universal)
+                crystalNumber = crystalNumber2;
+        }
+
+        return crystalNumber;
     }
 
     private Sprite GetCrystalSprite(CrystalType type)
