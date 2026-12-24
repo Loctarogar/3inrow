@@ -46,6 +46,9 @@ public class BoardManager : MonoBehaviour
     private int comboLevel = 0;
     private List<Vector2Int> currentMatch = new List<Vector2Int>();
     private int currentMatchPoints;
+    private int redMatchCount;
+    private int blueMatchCount;
+    private int greenMatchCount;
     void Start()
     {
         CreateBoard();
@@ -307,6 +310,9 @@ public class BoardManager : MonoBehaviour
         }
 
         comboLevel = 1;
+        redMatchCount = 0;
+        blueMatchCount = 0;
+        greenMatchCount = 0;
 
         // Szukamy połączonych dopasowań, w tym T i L.
         ExpandMatches();
@@ -374,6 +380,26 @@ public class BoardManager : MonoBehaviour
         }
 
         GameManager.EndHeroTurn();
+    }
+    private void CountMatchedCrystals()
+    {
+        foreach (Vector2Int position in matchedPositions)
+        {
+            switch (board[position.x, position.y])
+            {
+                case CrystalType.Red:
+                    redMatchCount++;
+                    break;
+
+                case CrystalType.Blue:
+                    blueMatchCount++;
+                    break;
+
+                case CrystalType.Green:
+                    greenMatchCount++;
+                    break;
+            }
+        }
     }
 
     private bool FindMatchesAt(int x, int y, bool horizontal)
