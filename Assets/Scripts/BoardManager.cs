@@ -316,7 +316,7 @@ public class BoardManager : MonoBehaviour
 
         // Szukamy połączonych dopasowań, w tym T i L.
         ExpandMatches();
-
+        CountMatchedCrystals();
         // Usuwamy zapisane kryształy.
         foreach (Vector2Int position in matchedPositions)
         {
@@ -360,7 +360,7 @@ public class BoardManager : MonoBehaviour
 
             comboLevel++;
 
-
+            CountMatchedCrystals();
             ExpandMatches();
 
             foreach (Vector2Int position in matchedPositions) 
@@ -400,6 +400,33 @@ public class BoardManager : MonoBehaviour
                     break;
             }
         }
+    }
+    private int CalculateRedDamage()
+    {
+        if (redMatchCount >= 7) return 12;
+        if (redMatchCount == 6) return 10;
+        if (redMatchCount == 5) return 8;
+        if (redMatchCount == 4) return 7;
+        if (redMatchCount == 3) return 5;
+
+        return 0;
+    }
+    private int CalculateBlueHealing()
+    {
+        if (blueMatchCount >= 7) return 10;
+        if (blueMatchCount == 6) return 8;
+        if (blueMatchCount == 5) return 7;
+        if (blueMatchCount == 4) return 5;
+        if (blueMatchCount == 3) return 3;
+
+        return 0;
+    }
+    private int CalculateGreenProtection()
+    {
+        if (greenMatchCount >= 5) return 2;
+        if (greenMatchCount >= 3) return 1;
+
+        return 0;
     }
 
     private bool FindMatchesAt(int x, int y, bool horizontal)
