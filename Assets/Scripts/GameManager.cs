@@ -68,6 +68,16 @@ public class GameManager : MonoBehaviour
 
     }
 
+    public static void RestoreBattleStats()
+    {
+        if (battleStats == null)
+            return;
+
+        battleStats.RestoreOriginalStats();
+        battleStats = null;
+        heroProtectionBonus = 0;
+    }
+
     public static void AddHeroProtection(int protection)
     {
         heroProtectionBonus += protection;
