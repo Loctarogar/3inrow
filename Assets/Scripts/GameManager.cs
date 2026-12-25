@@ -74,6 +74,12 @@ public class GameManager : MonoBehaviour
         int finalDamage = Mathf.Max(0, totalAttack - WarlordData.instance.warlordProtection);
         WarlordData.instance.warlordHealth -= finalDamage;
     }
+
+    public static void ApplyHeroHealing(int healing)
+    {
+        HeroData.instance.heroHealth += healing;
+    }
+
     public static void WarlordTurn()
     {
         Debug.Log("WarlordTurn: START");

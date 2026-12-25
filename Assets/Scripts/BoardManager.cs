@@ -379,6 +379,8 @@ public class BoardManager : MonoBehaviour
             matchedPositions.Clear();
         }
 
+        GameManager.ApplyHeroAttack(CalculateRedDamage());
+        GameManager.ApplyHeroHealing(CalculateBlueHealing());
         GameManager.AddHeroProtection(CalculateGreenProtection());
         GameManager.EndHeroTurn();
     }
