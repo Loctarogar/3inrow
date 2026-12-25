@@ -7,6 +7,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject warlord;
     [SerializeField] private GameObject boardBacground;
     [SerializeField] private GameObject crystalBoard;
+    private static int heroProtectionBonus;
 
     private SpriteRenderer heroRenderer;
     private SpriteRenderer warlordRenderer;
@@ -17,6 +18,7 @@ public class GameManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        heroProtectionBonus = 0;
         if (hero != null)
         {
             heroRenderer = hero.GetComponent<SpriteRenderer>();
