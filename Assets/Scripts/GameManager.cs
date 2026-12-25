@@ -8,6 +8,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject boardBacground;
     [SerializeField] private GameObject crystalBoard;
     private static int heroProtectionBonus;
+    private static BattleStats battleStats;
 
     private SpriteRenderer heroRenderer;
     private SpriteRenderer warlordRenderer;
@@ -18,6 +19,9 @@ public class GameManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        battleStats = new BattleStats();
+        battleStats.SaveOriginalStats();
+
         heroProtectionBonus = 0;
         if (hero != null)
         {
