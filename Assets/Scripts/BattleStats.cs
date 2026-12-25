@@ -1,17 +1,20 @@
 public class BattleStats
 {
-    private int originalHeroHealth;
-    private int originalWarlordHealth;
+    private HeroData originalHero;
+    private WarlordData originalWarlord;
 
     public void SaveOriginalStats()
     {
-        originalHeroHealth = HeroData.instance.heroHealth;
-        originalWarlordHealth = WarlordData.instance.warlordHealth;
+        originalHero = HeroData.instance;
+        originalWarlord = WarlordData.instance;
+
+        HeroData.instance = (HeroData)HeroData.instance.MemberwiseClone();
+        WarlordData.instance = (WarlordData)WarlordData.instance.MemberwiseClone();
     }
 
     public void RestoreOriginalStats()
     {
-        HeroData.instance.heroHealth = originalHeroHealth;
-        WarlordData.instance.warlordHealth = originalWarlordHealth;
+        HeroData.instance = originalHero;
+        WarlordData.instance = originalWarlord;
     }
 }
