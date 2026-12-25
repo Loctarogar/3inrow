@@ -30,7 +30,7 @@ MonoBehaviour:
   m_Nodes:
   - rid: 738277287275004088
   - rid: 738277336133140549
-  m_VersionTimestamp: 639329634566442527
+  m_VersionTimestamp: 639338152038248710
   m_SerializedVersion: 3
   m_DebugInfo: {fileID: -1532354980394028944}
   m_RuntimeGraph: {fileID: 6490938834384630262}
@@ -53,8 +53,7 @@ MonoBehaviour:
     NamedChildren: []
     IsPlaceholder: 0
   - Name: Evaluate Warlord Strategy
-    Story: Evaluate the current battle state, read the Warlord's behaviour profile
-      and available special abilities, and determine the best action for the Warlord.
+    Story: Evaluate the Warlord profile and select a combat strategy.
     RuntimeTypeString: EvaluateWarlordStrategyAction, Assembly-CSharp, Version=0.0.0.0,
       Culture=neutral, PublicKeyToken=null
     RuntimeTypeID:
@@ -208,8 +207,8 @@ MonoBehaviour:
           rid: 738277287275004092
         BlackboardGroupReferences: []
         Root:
-          rid: 738277336133140568
-        m_VersionTimestamp: 639329634566442527
+          rid: 738277559507353668
+        m_VersionTimestamp: 639338152038248710
     - rid: 738277287275004092
       type: {class: BlackboardReference, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -220,8 +219,8 @@ MonoBehaviour:
       type: {class: Blackboard, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         m_Variables:
-        - rid: 738277336133140570
-    - rid: 738277336133140568
+        - rid: 738277559507353670
+    - rid: 738277559507353668
       type: {class: Start, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -232,10 +231,10 @@ MonoBehaviour:
         m_Parent:
           rid: -2
         m_Child:
-          rid: 738277336133140569
+          rid: 738277559507353669
         Repeat: 0
         AllowMultipleRepeatsPerTick: 0
-    - rid: 738277336133140569
+    - rid: 738277559507353669
       type: {class: EvaluateWarlordStrategyAction, ns: , asm: Assembly-CSharp}
       data:
         ID:
@@ -244,8 +243,9 @@ MonoBehaviour:
         Graph:
           rid: 738277287275004091
         m_Parent:
-          rid: 738277336133140568
-    - rid: 738277336133140570
+          rid: 738277559507353668
+        actionType: 0
+    - rid: 738277559507353670
       type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
