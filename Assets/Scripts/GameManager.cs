@@ -80,6 +80,13 @@ public class GameManager : MonoBehaviour
         HeroData.instance.heroHealth += healing;
     }
 
+    public static void ApplyWarlordAttack()
+    {
+        int totalHeroProtection = HeroData.instance.heroProtection + heroProtectionBonus;
+        int finalDamage = Mathf.Max(0, WarlordData.instance.warlordAttack - totalHeroProtection);
+        HeroData.instance.heroHealth -= finalDamage;
+    }
+
     public static void WarlordTurn()
     {
         Debug.Log("WarlordTurn: START");
@@ -102,6 +109,7 @@ public class GameManager : MonoBehaviour
 
     public static void EndWarlordTurn()
     {
+        ApplyWarlordAttack();
         isItHeroTurn = true;
         MakeMove();
     }
