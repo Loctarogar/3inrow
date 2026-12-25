@@ -379,6 +379,7 @@ public class BoardManager : MonoBehaviour
             matchedPositions.Clear();
         }
 
+        GameManager.AddHeroProtection(CalculateGreenProtection());
         GameManager.EndHeroTurn();
     }
     private void CountMatchedCrystals()

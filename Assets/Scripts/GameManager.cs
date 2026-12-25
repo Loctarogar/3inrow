@@ -63,6 +63,11 @@ public class GameManager : MonoBehaviour
     {
 
     }
+
+    public static void AddHeroProtection(int protection)
+    {
+        heroProtectionBonus += protection;
+    }
     public static void WarlordTurn()
     {
         Debug.Log("WarlordTurn: START");
