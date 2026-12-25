@@ -360,8 +360,8 @@ public class BoardManager : MonoBehaviour
 
             comboLevel++;
 
-            CountMatchedCrystals();
             ExpandMatches();
+            CountMatchedCrystals();
 
             foreach (Vector2Int position in matchedPositions) 
             {
@@ -764,21 +764,3 @@ public class BoardManager : MonoBehaviour
         
     }
 }
-
-/* 
- 1.wygenerować kryształy na planszy tak żeby nie było dopasowań -> CreateBoard() 
- 2 start tury -> ?
- 3.pobrać koordynaty wybranego graczem/generałem kryształa po jego przystawieniu -> ?
- 4.dla wybranego kryształa sprawdzić czy są dopasowania -> ?
-   jeżeli nie ma dopasowań to wrócić kryształy na miejsca -> ?
- 5.jeżeli są dopasowania, uruchomić licznik dopasowanych kryształów -> ?
- 6.dodać ilość krystałów do licznika -> ?
- 7.usunąć dopasowane kryształy -> ?
- 8.sprawdzić całą płanszę (każdy kryształ od lewego z góry) czy są inne dopasowanias  -> ?
- 9.usuwać dopasowania na bieżąco dodająć ilości usuniętych kryształów do licznika kryształów -> ?
- 10.uruchomić mechanizm opadania kryształów -> ?
- 11.uruchomić mechanizm dodania brakujących kryształów -> ?
- 12.powtarzać punkty 7-11 aż nie zostanie dopasowań -> ?
- 13.naliczyć graczowi/generałowi punkty dopasowanych kryształów -> ?
- 14.koniec tury -> ?
- */
