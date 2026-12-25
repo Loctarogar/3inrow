@@ -68,6 +68,12 @@ public class GameManager : MonoBehaviour
     {
         heroProtectionBonus += protection;
     }
+    public static void ApplyHeroAttack(int bonusAttack)
+    {
+        int totalAttack = HeroData.instance.heroAttack + bonusAttack;
+        int finalDamage = Mathf.Max(0, totalAttack - WarlordData.instance.warlordProtection);
+        WarlordData.instance.warlordHealth -= finalDamage;
+    }
     public static void WarlordTurn()
     {
         Debug.Log("WarlordTurn: START");
