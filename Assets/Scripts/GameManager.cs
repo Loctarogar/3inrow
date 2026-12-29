@@ -8,6 +8,8 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject boardBacground;
     [SerializeField] private GameObject crystalBoard;
     private static int heroProtectionBonus;
+    private string heroStatsJson;
+    private string warlordStatsJson;
 
     private SpriteRenderer heroRenderer;
     private SpriteRenderer warlordRenderer;
@@ -18,6 +20,11 @@ public class GameManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        if (HeroData.instance != null)
+            heroStatsJson = JsonUtility.ToJson(HeroData.instance);
+
+        if (WarlordData.instance != null)
+            warlordStatsJson = JsonUtility.ToJson(WarlordData.instance);
 
         heroProtectionBonus = 0;
         if (hero != null)
@@ -114,6 +121,17 @@ public class GameManager : MonoBehaviour
         ApplyWarlordAttack();
         isItHeroTurn = true;
         MakeMove();
+    }
+
+    public void RestoreBattleStats()
+    {
+        if (HeroData.instance != null && !string.IsNullOrEmpty(heroStatsJson))
+            JsonUtility.FromJsonOverwrite(heroStatsJson, HeroData.instance);
+
+        if (WarlordData.instance != null && !string.IsNullOrEmpty(warlordStatsJson))
+            JsonUtility.FromJsonOverwrite(warlordStatsJson, WarlordData.instance);
+
+        heroProtectionBonus = 0;
     }
     // Update is called once per frame
     void Update()
