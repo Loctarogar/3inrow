@@ -10,7 +10,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject victoryPanel;
     [SerializeField] private GameObject defeatPanel;
     private static int heroProtectionBonus;
-    private static bool battleEnded;
+    public static bool battleEnded;
     private string heroStatsJson;
     private string warlordStatsJson;
 
