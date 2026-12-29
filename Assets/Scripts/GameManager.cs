@@ -10,6 +10,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject victoryPanel;
     [SerializeField] private GameObject defeatPanel;
     private static int heroProtectionBonus;
+    private static bool battleEnded;
     private string heroStatsJson;
     private string warlordStatsJson;
 
@@ -29,6 +30,7 @@ public class GameManager : MonoBehaviour
             warlordStatsJson = JsonUtility.ToJson(WarlordData.instance);
 
         heroProtectionBonus = 0;
+        battleEnded = false;
         if (hero != null)
         {
             heroRenderer = hero.GetComponent<SpriteRenderer>();
@@ -55,7 +57,10 @@ public class GameManager : MonoBehaviour
     }
 
     public static void MakeMove()
-    { 
+    {
+        if (battleEnded)
+            return;
+
         switch (isItHeroTurn)
         {
             case true:
@@ -84,6 +89,8 @@ public class GameManager : MonoBehaviour
         int totalAttack = HeroData.instance.heroAttack + bonusAttack;
         int finalDamage = Mathf.Max(0, totalAttack - WarlordData.instance.warlordProtection);
         WarlordData.instance.warlordHealth -= finalDamage;
+
+        FindFirstObjectByType<GameManager>().CheckBattleEnd();
     }
 
     public static void ApplyHeroHealing(int healing)
@@ -96,6 +103,8 @@ public class GameManager : MonoBehaviour
         int totalHeroProtection = HeroData.instance.heroProtection + heroProtectionBonus;
         int finalDamage = Mathf.Max(0, WarlordData.instance.warlordAttack - totalHeroProtection);
         HeroData.instance.heroHealth -= finalDamage;
+
+        FindFirstObjectByType<GameManager>().CheckBattleEnd();
     }
 
     public static void WarlordTurn()
@@ -114,13 +123,23 @@ public class GameManager : MonoBehaviour
 
     public static void EndHeroTurn()
     {
+        if (battleEnded)
+            return;
+
         isItHeroTurn = false;
         MakeMove();
     }
 
     public static void EndWarlordTurn()
     {
+        if (battleEnded)
+            return;
+
         ApplyWarlordAttack();
+
+        if (battleEnded)
+            return;
+
         isItHeroTurn = true;
         MakeMove();
     }
@@ -134,6 +153,29 @@ public class GameManager : MonoBehaviour
             JsonUtility.FromJsonOverwrite(warlordStatsJson, WarlordData.instance);
 
         heroProtectionBonus = 0;
+    }
+
+    private void CheckBattleEnd()
+    {
+        if (battleEnded)
+            return;
+
+        if (WarlordData.instance.warlordHealth <= 0)
+        {
+            battleEnded = true;
+            RestoreBattleStats();
+
+            if (victoryPanel != null)
+                victoryPanel.SetActive(true);
+        }
+        else if (HeroData.instance.heroHealth <= 0)
+        {
+            battleEnded = true;
+            RestoreBattleStats();
+
+            if (defeatPanel != null)
+                defeatPanel.SetActive(true);
+        }
     }
     // Update is called once per frame
     void Update()
