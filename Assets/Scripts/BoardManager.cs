@@ -734,6 +734,8 @@ public class BoardManager : MonoBehaviour
         second.Initialize(source.x, source.y, this);
 
         yield return new WaitForSeconds(0.5f);
+        if (GameManager.battleEnded)
+            yield break;
 
         matchedPositions.Clear();
 
