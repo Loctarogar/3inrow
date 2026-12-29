@@ -7,6 +7,8 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject warlord;
     [SerializeField] private GameObject boardBacground;
     [SerializeField] private GameObject crystalBoard;
+    [SerializeField] private GameObject victoryPanel;
+    [SerializeField] private GameObject defeatPanel;
     private static int heroProtectionBonus;
     private string heroStatsJson;
     private string warlordStatsJson;

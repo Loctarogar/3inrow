@@ -152,6 +152,8 @@ MonoBehaviour:
   warlord: {fileID: 1680002060}
   boardBacground: {fileID: 2111782233}
   crystalBoard: {fileID: 300242285}
+  victoryPanel: {fileID: 1794453027}
+  defeatPanel: {fileID: 625310842}
 --- !u!4 &33291936
 Transform:
   m_ObjectHideFlags: 0
@@ -1323,7 +1325,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &625310843
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2998,7 +3000,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1794453028
 RectTransform:
   m_ObjectHideFlags: 0
