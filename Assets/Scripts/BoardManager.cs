@@ -380,6 +380,8 @@ public class BoardManager : MonoBehaviour
         }
 
         GameManager.ApplyHeroAttack(CalculateRedDamage());
+        if (GameManager.IsBattleEnded())
+            yield break;
         GameManager.ApplyHeroHealing(CalculateBlueHealing());
         GameManager.AddHeroProtection(CalculateGreenProtection());
         GameManager.EndHeroTurn();
