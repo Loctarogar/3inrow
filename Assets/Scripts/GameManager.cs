@@ -168,6 +168,16 @@ public class GameManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (HeroData.instance == null || WarlordData.instance == null)
+            return;
+
+        if (HeroData.instance.heroHealth <= 0 ||
+            WarlordData.instance.warlordHealth <= 0)
+        {
+            CheckBattleEnd();
+            return;
+        }
+
         if (HeroData.instance != null && heroHealthFill != null)
         {
             heroHealthFill.fillAmount = Mathf.Clamp01(
