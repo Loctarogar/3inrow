@@ -2573,6 +2573,7 @@ MonoBehaviour:
     heroDamage: 20
     heroMagic: 75
     heroProtection: 5
+    heroMaxProtection: 5
     heroCountry: 
     campaignStage: 1
     currentBattle: 
@@ -2585,6 +2586,7 @@ MonoBehaviour:
     heroDamage: 20
     heroMagic: 50
     heroProtection: 5
+    heroMaxProtection: 5
     heroCountry: 
     campaignStage: 1
     currentBattle: 
@@ -2597,6 +2599,7 @@ MonoBehaviour:
     heroDamage: 30
     heroMagic: 50
     heroProtection: 5
+    heroMaxProtection: 5
     heroCountry: 
     campaignStage: 1
     currentBattle: 
@@ -2609,6 +2612,7 @@ MonoBehaviour:
     heroDamage: 20
     heroMagic: 65
     heroProtection: 5
+    heroMaxProtection: 5
     heroCountry: 
     campaignStage: 1
     currentBattle: 
@@ -2622,6 +2626,7 @@ MonoBehaviour:
     heroDamage: 30
     heroMagic: 50
     heroProtection: 5
+    heroMaxProtection: 5
     heroCountry: 
     campaignStage: 1
     currentBattle: 
@@ -2634,6 +2639,7 @@ MonoBehaviour:
     heroDamage: 20
     heroMagic: 50
     heroProtection: 5
+    heroMaxProtection: 5
     heroCountry: 
     campaignStage: 1
     currentBattle: 
@@ -2646,6 +2652,7 @@ MonoBehaviour:
     heroDamage: 15
     heroMagic: 65
     heroProtection: 5
+    heroMaxProtection: 5
     heroCountry: 
     campaignStage: 1
     currentBattle: 
@@ -2658,6 +2665,7 @@ MonoBehaviour:
     heroDamage: 20
     heroMagic: 60
     heroProtection: 5
+    heroMaxProtection: 5
     heroCountry: 
     campaignStage: 1
     currentBattle: 
