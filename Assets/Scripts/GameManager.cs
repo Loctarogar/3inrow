@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class GameManager : MonoBehaviour
 {
@@ -9,6 +10,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject crystalBoard;
     [SerializeField] private GameObject victoryPanel;
     [SerializeField] private GameObject defeatPanel;
+    [SerializeField] private Image heroHealthFill;
     private static int heroProtectionBonus;
     public static bool battleEnded;
 
@@ -165,5 +167,11 @@ public class GameManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (HeroData.instance != null && heroHealthFill != null)
+        {
+            heroHealthFill.fillAmount = Mathf.Clamp01(
+                (float)HeroData.instance.heroHealth / HeroData.instance.heroMaxHealth
+            );
+        }
     }
 }
