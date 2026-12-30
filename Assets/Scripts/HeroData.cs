@@ -13,6 +13,7 @@ public class HeroData
     public int heroDamage;
     public int heroMagic;
     public int heroProtection;
+    public int heroMaxProtection;
     public string heroCountry;
     public int campaignStage = 1;
     public string currentBattle;
