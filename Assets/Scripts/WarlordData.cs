@@ -20,6 +20,7 @@ public class WarlordData
     public int warlordAttack;
     public int warlordMagic;
     public int warlordProtection;
+    public int warlordMaxProtection;
     public List<string> specialAbilities = new List<string>();
     public static WarlordData instance;
     public Sprite warlordImage;
