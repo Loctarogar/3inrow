@@ -11,6 +11,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject victoryPanel;
     [SerializeField] private GameObject defeatPanel;
     [SerializeField] private Image heroHealthFill;
+    [SerializeField] private Image warlordHealthFill;
     private static int heroProtectionBonus;
     public static bool battleEnded;
 
@@ -171,6 +172,14 @@ public class GameManager : MonoBehaviour
         {
             heroHealthFill.fillAmount = Mathf.Clamp01(
                 (float)HeroData.instance.heroHealth / HeroData.instance.heroMaxHealth
+            );
+        }
+
+        if (WarlordData.instance != null && warlordHealthFill != null)
+        {
+            warlordHealthFill.fillAmount = Mathf.Clamp01(
+                (float)WarlordData.instance.warlordHealth /
+                WarlordData.instance.warlordMaxHealth
             );
         }
     }
