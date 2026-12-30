@@ -11,8 +11,6 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject defeatPanel;
     private static int heroProtectionBonus;
     public static bool battleEnded;
-    private string heroStatsJson;
-    private string warlordStatsJson;
 
     private SpriteRenderer heroRenderer;
     private SpriteRenderer warlordRenderer;
@@ -23,12 +21,6 @@ public class GameManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        if (HeroData.instance != null)
-            heroStatsJson = JsonUtility.ToJson(HeroData.instance);
-
-        if (WarlordData.instance != null)
-            warlordStatsJson = JsonUtility.ToJson(WarlordData.instance);
-
         heroProtectionBonus = 0;
         battleEnded = false;
         if (hero != null)
@@ -144,16 +136,7 @@ public class GameManager : MonoBehaviour
         MakeMove();
     }
 
-    public void RestoreBattleStats()
-    {
-        if (HeroData.instance != null && !string.IsNullOrEmpty(heroStatsJson))
-            JsonUtility.FromJsonOverwrite(heroStatsJson, HeroData.instance);
-
-        if (WarlordData.instance != null && !string.IsNullOrEmpty(warlordStatsJson))
-            JsonUtility.FromJsonOverwrite(warlordStatsJson, WarlordData.instance);
-
-        heroProtectionBonus = 0;
-    }
+    
 
     private void CheckBattleEnd()
     {
@@ -163,7 +146,6 @@ public class GameManager : MonoBehaviour
         if (WarlordData.instance.warlordHealth <= 0)
         {
             battleEnded = true;
-            RestoreBattleStats();
 
             if (victoryPanel != null)
                 victoryPanel.SetActive(true);
@@ -171,7 +153,6 @@ public class GameManager : MonoBehaviour
         else if (HeroData.instance.heroHealth <= 0)
         {
             battleEnded = true;
-            RestoreBattleStats();
 
             if (defeatPanel != null)
                 defeatPanel.SetActive(true);
