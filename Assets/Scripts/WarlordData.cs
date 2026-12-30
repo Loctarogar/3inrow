@@ -16,6 +16,7 @@ public class WarlordData
     public string warlordCountry;
     public string warlordCity;
     public int warlordHealth;
+    public int warlordMaxHealth;
     public int warlordAttack;
     public int warlordMagic;
     public int warlordProtection;
