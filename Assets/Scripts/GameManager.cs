@@ -1,4 +1,5 @@
 using System;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -12,6 +13,13 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject defeatPanel;
     [SerializeField] private Image heroHealthFill;
     [SerializeField] private Image warlordHealthFill;
+    [SerializeField] private Sprite eldoriaEndTurnScreen;
+    [SerializeField] private Sprite mechanisEndTurnScreen;
+    [SerializeField] private Image victoryImage;
+    [SerializeField] private Image defeatImage;
+    [SerializeField] private TMP_Text victoryText;
+    [SerializeField] private TMP_Text defeatText;
+
     private static int heroProtectionBonus;
     public static bool battleEnded;
 
@@ -21,17 +29,16 @@ public class GameManager : MonoBehaviour
     // true - bohater, false - general
     public static Boolean isItHeroTurn = true;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         heroProtectionBonus = 0;
         battleEnded = false;
+
         if (hero != null)
         {
             heroRenderer = hero.GetComponent<SpriteRenderer>();
-            if(HeroData.instance != null)
+            if (HeroData.instance != null)
             {
-                //heroRenderer.sprite = FindFirstObjectByType<HeroSelectionController>().GetHeroSprite(HeroData.instance.heroName);
                 heroRenderer.sprite = HeroData.instance.heroImage;
                 hero.SetActive(true);
             }
@@ -71,14 +78,13 @@ public class GameManager : MonoBehaviour
 
     public static void HeroTurn()
     {
-
     }
-
 
     public static void AddHeroProtection(int protection)
     {
         heroProtectionBonus += protection;
     }
+
     public static void ApplyHeroAttack(int bonusAttack)
     {
         int totalAttack = HeroData.instance.heroAttack + bonusAttack;
@@ -139,8 +145,6 @@ public class GameManager : MonoBehaviour
         MakeMove();
     }
 
-    
-
     private void CheckBattleEnd()
     {
         if (battleEnded)
@@ -149,23 +153,50 @@ public class GameManager : MonoBehaviour
         if (WarlordData.instance.warlordHealth <= 0)
         {
             battleEnded = true;
-
-            if (victoryPanel != null)
-                victoryPanel.SetActive(true);
+            ShowBattleEndScreen(true);
         }
         else if (HeroData.instance.heroHealth <= 0)
         {
             battleEnded = true;
+            ShowBattleEndScreen(false);
+        }
+    }
+
+    private void ShowBattleEndScreen(bool victory)
+    {
+        Sprite endTurnScreen = HeroData.instance.heroCountry == "Eldoria"
+            ? eldoriaEndTurnScreen
+            : mechanisEndTurnScreen;
+
+        if (victory)
+        {
+            if (victoryImage != null)
+                victoryImage.sprite = endTurnScreen;
+
+            if (victoryText != null)
+                victoryText.text = "Zwycięstwo";
+
+            if (victoryPanel != null)
+                victoryPanel.SetActive(true);
+        }
+        else
+        {
+            if (defeatImage != null)
+                defeatImage.sprite = endTurnScreen;
+
+            if (defeatText != null)
+                defeatText.text = "Porażka";
 
             if (defeatPanel != null)
                 defeatPanel.SetActive(true);
         }
     }
+
     public void ReturnToWorldMap()
     {
         UnityEngine.SceneManagement.SceneManager.LoadScene("WorldMapScene");
     }
-    // Update is called once per frame
+
     void Update()
     {
         if (HeroData.instance == null || WarlordData.instance == null)
@@ -178,14 +209,14 @@ public class GameManager : MonoBehaviour
             return;
         }
 
-        if (HeroData.instance != null && heroHealthFill != null)
+        if (heroHealthFill != null)
         {
             heroHealthFill.fillAmount = Mathf.Clamp01(
                 (float)HeroData.instance.heroHealth / HeroData.instance.heroMaxHealth
             );
         }
 
-        if (WarlordData.instance != null && warlordHealthFill != null)
+        if (warlordHealthFill != null)
         {
             warlordHealthFill.fillAmount = Mathf.Clamp01(
                 (float)WarlordData.instance.warlordHealth /
