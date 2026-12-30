@@ -2627,7 +2627,7 @@ MonoBehaviour:
     heroMagic: 50
     heroProtection: 5
     heroMaxProtection: 5
-    heroCountry: 
+    heroCountry: Mechanis 
     campaignStage: 1
     currentBattle: 
     completedBattles: []
@@ -2640,7 +2640,7 @@ MonoBehaviour:
     heroMagic: 50
     heroProtection: 5
     heroMaxProtection: 5
-    heroCountry: 
+    heroCountry: Mechanis 
     campaignStage: 1
     currentBattle: 
     completedBattles: []
@@ -2653,7 +2653,7 @@ MonoBehaviour:
     heroMagic: 65
     heroProtection: 5
     heroMaxProtection: 5
-    heroCountry: 
+    heroCountry: Mechanis 
     campaignStage: 1
     currentBattle: 
     completedBattles: []
@@ -2666,7 +2666,7 @@ MonoBehaviour:
     heroMagic: 60
     heroProtection: 5
     heroMaxProtection: 5
-    heroCountry: 
+    heroCountry: Mechanis 
     campaignStage: 1
     currentBattle: 
     completedBattles: []
