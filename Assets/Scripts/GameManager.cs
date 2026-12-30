@@ -177,6 +177,10 @@ public class GameManager : MonoBehaviour
                 defeatPanel.SetActive(true);
         }
     }
+    public void ReturnToWorldMap()
+    {
+        UnityEngine.SceneManagement.SceneManager.LoadScene("WorldMapScene");
+    }
     // Update is called once per frame
     void Update()
     {
