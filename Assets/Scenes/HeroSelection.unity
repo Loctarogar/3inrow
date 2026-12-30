@@ -2574,7 +2574,7 @@ MonoBehaviour:
     heroMagic: 75
     heroProtection: 5
     heroMaxProtection: 5
-    heroCountry: 
+    heroCountry: Eldoria 
     campaignStage: 1
     currentBattle: 
     completedBattles: []
@@ -2587,7 +2587,7 @@ MonoBehaviour:
     heroMagic: 50
     heroProtection: 5
     heroMaxProtection: 5
-    heroCountry: 
+    heroCountry: Eldoria 
     campaignStage: 1
     currentBattle: 
     completedBattles: []
@@ -2600,7 +2600,7 @@ MonoBehaviour:
     heroMagic: 50
     heroProtection: 5
     heroMaxProtection: 5
-    heroCountry: 
+    heroCountry: Eldoria 
     campaignStage: 1
     currentBattle: 
     completedBattles: []
@@ -2613,7 +2613,7 @@ MonoBehaviour:
     heroMagic: 65
     heroProtection: 5
     heroMaxProtection: 5
-    heroCountry: 
+    heroCountry: Eldoria 
     campaignStage: 1
     currentBattle: 
     completedBattles: []
